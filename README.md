@@ -46,6 +46,13 @@ Everything specific to one athlete lives in `athlete/`:
 
 Replace these files with the new athlete's, then render the site.
 
+**Data Collection App**:
+
+Shiny app (`data-collection-app/`) for entering test results and streaming isometric strength data from a Tindeq Progressor over Bluetooth. It runs locally, not on Connect Cloud, and writes to `athlete/`.
+
+-   Run with `shiny::runApp("data-collection-app")`
+-   Requires a conda environment named `tindeq`; see `data-collection-app/requirements.txt` for setup
+
 **Workflows**:
 
 Published on Posit Connect Cloud, which redeploys when a push is synced to the `main` branch.
