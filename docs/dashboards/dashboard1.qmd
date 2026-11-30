@@ -1,6 +1,6 @@
 ---
 title: "CMJ Dashboard"
-subtitle: "`r readxl::read_excel('athlete/ACL-Intake-Form.xlsx')$Name`"
+subtitle: "`r source('R/data.R'); get_intake()$Name`"
 format: 
   html:
     toc: true

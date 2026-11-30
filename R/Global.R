@@ -28,6 +28,7 @@ library(showtext)
 #library(shinylive)
 
 source("R/plot_functions.R")
+source("R/data.R")
 
 options(bslib.bs_version = 5)
 
@@ -35,9 +36,7 @@ options(bslib.bs_version = 5)
 #1. REHAB DETAILS ----
 ####
 
-Rehab_Info <- read_excel(
-  "athlete/ACL-Intake-Form.xlsx"
-  ) %>% 
+Rehab_Info <- get_intake() %>% 
   clean_names()
 
 #Injured Limb
@@ -105,11 +104,7 @@ phase0_length <- ifelse(
 athlete_name <- Rehab_Info$name
 
 #Load and wrangle Force Plate Data - currently coming from excel
-FPDatabase_full <- read_excel("athlete/FP-Database.xlsx",
-                              sheet = "Database",
-                              range = cell_cols("A:BQ"),
-                              na = c("","N/A","NaN")
-) %>%
+FPDatabase_full <- get_force_plates() %>%
   clean_names() %>%
   filter(athlete == athlete_name) %>%
   mutate(date_ddmmyear = as.Date(date_ddmmyear),
@@ -185,7 +180,7 @@ post_80s_SJ <- FPDatabase_full %>%
 #3. WELLNESS MONITORING ----
 ####
 
-daily_mon_raw <- read_xlsx("athlete/outcome_data.xlsx", sheet = "daily") %>%
+daily_mon_raw <- get_outcomes("daily") %>%
   clean_names() #%>%
   # mutate(date_ddmmyear = as.Date(date),
   #        date_ddmmyear2 =  (format(date_ddmmyear, "%b %d, %Y")))
@@ -210,7 +205,7 @@ daily_mon_raw <- read_xlsx("athlete/outcome_data.xlsx", sheet = "daily") %>%
 #   mutate(date_ddmmyear = as.Date(date),
 #          date_ddmmyear2 =  (format(date_ddmmyear, "%b %d, %Y")))
 
-phase0 <- read_xlsx("athlete/outcome_data.xlsx", sheet = "Phase_data") %>%
+phase0 <- get_outcomes("Phase_data") %>%
   clean_names() %>%
   mutate(date_ddmmyear = (format(date, "%b %d, %Y")))
 
@@ -229,9 +224,7 @@ phase0 <- read_xlsx("athlete/outcome_data.xlsx", sheet = "Phase_data") %>%
 #          date_ddmmyear2 =  (format(date_ddmmyear, "%b %d, %Y")))
 
 
-iso_joint <- read_csv(
-  "athlete/tindeq_results.csv"
-) %>% clean_names() %>%
+iso_joint <- get_tindeq() %>% clean_names() %>%
   mutate(date_ddmmyear = as.Date(timestamp),
          date_ddmmyear2 =  (format(date_ddmmyear, "%b %d, %Y")))
 
@@ -243,11 +236,11 @@ iso_joint <- read_csv(
 ####
 
 #Load Criteria
-criteria_all <- read_xlsx("protocol/acl-protocol-criteria-2025.xlsx", sheet = "criteria_full") %>%
+criteria_all <- get_protocol_criteria() %>%
   clean_names()
 
 #Load Outcomes
-outcomes_raw_all <- read_xlsx("athlete/outcome_data.xlsx", sheet = "Phase_data") %>%
+outcomes_raw_all <- get_outcomes("Phase_data") %>%
   clean_names() %>%
   mutate(date_ddmmyear2 =  (format(date, "%b %d, %Y")))
   
