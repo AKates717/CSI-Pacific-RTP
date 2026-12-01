@@ -10,7 +10,7 @@ source("R/plot_functions.R")
 source("R/Themes.R")
 ```
 
-This chapter will focus exclusively on the time period between ACL injury and ACL Repair surgery (ACLR) and the objectives associated with the best outcomes throughout the rehabilitation. It is not always possible to choose the exact date of surgery, and the selection of the optimal pre-ACLR window is beyond the scope of this protocol, rather the goal here is to provide the information and tools to optimize this phase of the rehab. As seen below, **`r athlete_name`** has **`r phase0_length` days** to prepare for surgery.
+This chapter will focus exclusively on the time period between ACL injury and ACL Reconstruction surgery (ACLR) and the objectives associated with the best outcomes throughout the rehabilitation. It is not always possible to choose the exact date of surgery, and the selection of the optimal pre-ACLR window is beyond the scope of this protocol, rather the goal here is to provide the information and tools to optimize this phase of the rehab. As seen below, **`r athlete_name`** has **`r phase0_length` days** to prepare for surgery.
 
 ```{r}
 phase0_length_tbl <- tibble(
@@ -25,7 +25,7 @@ phase0_length_tbl <- tibble(
 phase0_length_tbl
 ```
 
-Regardless of the length of the prehab window, the research is clear that the length of time between injury and surgery is far less important than the quality of pre-ACLR care provided @young2023. Current research has found the following most important areas of focus at this stage:
+Regardless of the length of the prehab window, the condition of the knee going into surgery appears to matter more than the timing. Many surgeons now let the return of normal knee motion, rather than a set number of weeks, decide when to proceed with surgery: " if the knee is not straight, wait" @young2023. Current research has found the following most important areas of focus at this stage:
 
 ::: {.callout-important title="Most Important Goals — Pre-Op"}
 - Reduce pain and swelling
@@ -34,7 +34,7 @@ Regardless of the length of the prehab window, the research is clear that the le
 - Regain quadriceps and hamstring strength
 :::
 
-**`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in the @sec-phase0testing section of this chapter.
+**`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in the [Testing] section of this chapter.
 
 ```{r}
 #Create the table
