@@ -335,7 +335,78 @@ body.no-footer .footer {
   opacity: 0.15;
 }
 
+/* ---- Info tables: matches ak_gt_theme3() criteria tables ---- */
+.ak-table table {
+  width: 100%;
+  margin: 1rem 0 1.5rem;
+  border-collapse: collapse;
+  border-top: 3px solid #D71920;
+  border-bottom: 1px solid #A7A9AC;
+  font-family: "Open Sans", system-ui, sans-serif;
+}
+.ak-table table > :not(caption) > * > * {
+  padding: 8px 12px;
+  border-bottom: 1px solid #A7A9AC;
+  vertical-align: top;
+}
+.ak-table thead th {
+  --bs-table-bg: #FCFCFC;
+  background-color: #FCFCFC;
+  color: #111;
+  font-weight: 700;
+  text-align: left;
+}
+.ak-table tbody td:first-child {
+  font-weight: 600;
+  color: #111;
+}
+.ak-table td p { margin: 0 0 0.25rem; }
+.ak-table td p:last-child { margin-bottom: 0; }
+.ak-table caption {
+  caption-side: top;
+  text-align: left;
+  font-family: "Roboto Slab", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111;
+}
 
+/* ---- Subsection breathing room in guide chapters ---- */
+section.level2 > section.level3 {
+  margin-top: 2.75rem;
+}
+section.level2 > section.level3 > h3 {
+  font-family: "Roboto Slab", serif;
+  margin-bottom: 1rem;
+}
+section.level2 > section.level3 > h3::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-top: 0.4rem;
+  background: #D71920;
+}
+
+/* ---- References box (collapsed callout at end of chapter) ---- */
+div.callout.callout-note.ak-refs {
+  border: 1px solid #A7A9AC !important;
+  border-left: 4px solid #D71920 !important;
+}
+div.callout.callout-note.ak-refs > .callout-header {
+  background-color: #FCFCFC !important;
+}
+div.callout.callout-note.ak-refs .callout-title-container {
+  font-family: "Roboto Slab", serif;
+  font-weight: 700;
+  color: #111 !important;
+}
+.callout.ak-refs .callout-body-container {
+  font-size: 0.875rem;
+}
+.callout.ak-refs .csl-entry {
+  margin-bottom: 0.4rem;
+}
 
 
 

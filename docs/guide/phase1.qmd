@@ -255,3 +255,8 @@ All feedback is welcome, however here are some considerations that should help i
 
 - As an experienced practitioner who would be using this tool to lead a rehab: after reading this chapter, and familiarizing yourself with the program, the data collection tools, and the dashboards.. does it all align and fit together in a way that will help you take the lead on a rehab?
 - I would like a PS2 S&C practitioner to be able to read this chapter and feel comfortable that they understand the theory behind the program that they are implementing. Have I achieved this goal?
+
+::: {.callout-note .ak-refs collapse="true" title="References" icon="false"}
+::: {#refs}
+:::
+:::

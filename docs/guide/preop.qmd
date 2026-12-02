@@ -34,7 +34,7 @@ Regardless of the length of the prehab window, the condition of the knee going i
 - Regain quadriceps and hamstring strength
 :::
 
-**`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in the [Testing] section of this chapter.
+**`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in the [Testing](#sec-phase0testing) section of this chapter.
 
 ```{r}
 #Create the table
@@ -217,17 +217,77 @@ cat('</div>\n')  # end flex row
 
 ```
 
-## The Program
+```{=html}
+<div class="break-logo">
+  <img src="images/csi-logo-medal-only.png" alt="">
+</div>
+```
 
-Below you will find links to your training programs.
+## The Program
 
 [Pre-Op: Program 1](https://www.teambuildr.com/)
 
-When considering changes or further individualization of the program, see the lists below highlighting typically safe and unsafe exercises during this phase. To see how these exercises compare to other phases of the rehab, please see the **Exercise Phase Chart** in the book resources. All exercise programming should be done by a CSI Pacific S&C Coach or a physiotherapist.
+The CSI Pacific pre-op template draws on published protocols [@eitzen2010; @wilk2016; @cunha2022]. The program in TeamBuildr contains every exercise, set, rep and video. This section explains what each part of the program is for, when it starts or progresses, and what to do when the knee reacts. An example weekly schedule is not shown for the Pre-Op phase because the schedule will depend on the length of the pre-op window and will progress accordingly. Instead, @fig-preop-day provides an example of a typical day of pre-op rehabilitation.
 
-Exercises and activities during this phase typically include range of motion exercises, low impact aerobic exercise such as cycling, and a progressive strengthening regime. Strength exercises are programmed to progress in parallel with the expected clinical condition of the knee, but this will vary between cases. As the pain & swelling settles, and the range of motion increases, strength exercise can progress to include weighted exercises in the gym. Jumping and landing exercises are not included in the CSI Pacific Pre-Op Phase template program; these exercises may be included at the discretion of the lead S&C Coach or Physiotherapist. Aggressive change of direction activities should be avoided during this phase.
+![A typical day of Pre-op ACL rehabilitation. Mobility and activation should be performed 3x per day throughout the phase. The main workout will change daily and weekly. Times are shown as an example of how each day might be structured.](images/phase0_weekly_sched.png){#fig-preop-day .lightbox fig-align="center" width="270"}
 
-Peer-reviewed literature that was consulted in the making of pre-op programs is referenced here.
+Each component of the program plays an important role in preparing the athlete for surgery:
+
+- **Mobility** (daily): restores full knee extension first, then flexion. Full extension is the single most important goal before surgery.
+- **Activation** (daily): restores voluntary quadriceps control, working toward a straight leg raise with no extensor lag.
+- **Strength 1 & 2**: rebuilds quadriceps and hamstring strength toward the \> 90% LSI pre-op criteria.
+- **Non-ACLR**: maintains upper body, trunk and uninjured-limb fitness while the knee recovers.
+- **BFR**: adds a strength stimulus at low loads. See [Blood Flow Restriction](#blood-flow-restriction).
+
+### When to start and progress
+
+::: ak-table
++----------------+-----------------------------+---------------------------------------------------------+
+| Component      | When to Begin               | When to Progress                                        |
++================+=============================+=========================================================+
+| Mobility       | Immediately                 | Range of motion improves without increasing swelling    |
++----------------+-----------------------------+---------------------------------------------------------+
+| Activation     | Immediately                 | Quad sets and SLR are performed without lag             |
++----------------+-----------------------------+---------------------------------------------------------+
+| Strength 1 & 2 | Swelling ≤ 1+               | Previous session caused no increase in pain or swelling |
+|                |                             |                                                         |
+|                | Full passive knee extension |                                                         |
+|                |                             |                                                         |
+|                | SLR without lag             |                                                         |
++----------------+-----------------------------+---------------------------------------------------------+
+| Non-ACLR       | Immediately                 | As per the athlete's usual training                     |
++----------------+-----------------------------+---------------------------------------------------------+
+| BFR            | Extension deficit ≤ 5°      | As per the protocol chosen                              |
+|                |                             |                                                         |
+|                | Flexion ≥ 120°              |                                                         |
++----------------+-----------------------------+---------------------------------------------------------+
+:::
+
+### When the knee reacts
+
+At the start of every session, ensure that the athlete completes the wellness questionnaire, and perform a stroke test to assess swelling [@sturgill2009]. Only progress when the previous session caused no increase in pain or swelling @adams2012. Use the soreness rules below to adjust training [@fees1998; @adams2012]. Soreness in these scenarios refers to pain in the knee joint, not normal muscle soreness. Excessive soreness is indicated by an orange bar on the wellness plots found on the [home page](../../index.qmd) or in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
+
+::: ak-table
++--------------------------------------------------------+--------------------------------------+
+| If there is...                                         | Then...                              |
++========================================================+======================================+
+| Soreness during the warm-up that settles               | Stay at the current level            |
++--------------------------------------------------------+--------------------------------------+
+| Soreness during the warm-up that persists              | 2 days off, then drop back one level |
++--------------------------------------------------------+--------------------------------------+
+| Soreness during the warm-up that settles, then returns | 2 days off, then drop back one level |
++--------------------------------------------------------+--------------------------------------+
+| Soreness the day after a session                       | 1 day off, and do not progress       |
++--------------------------------------------------------+--------------------------------------+
+| No excessive soreness                                  | Progress as indicated in the program |
++--------------------------------------------------------+--------------------------------------+
+:::
+
+"Days off" applies to Strength (and, in later phases, Plyo, SAQ and running). Mobility and Activation should continue daily, as they help settle the knee.
+
+### Individualizing the program
+
+Mobility and Activation are the foundation of this phase and must be performed multiple times per day as prescribed. Exercise selection within Strength and Non-ACLR can be adapted to the athlete, the equipment available to them, and their sport. Strength exercises are programmed to progress in parallel with the expected clinical condition of the knee, but this will vary between cases. Jumping and landing are not part of the template, however the lead S&C coach or physiotherapist may consider adding them once the knee is settled. Aggressive change of direction should be avoided. Optional additions are covered in [Additional Resources](#additional-resources).
 
 ```{=html}
 <div class="break-logo">
@@ -235,13 +295,13 @@ Peer-reviewed literature that was consulted in the making of pre-op programs is 
 </div>
 ```
 
-## Additional Resources
+## Additional Resources {#additional-resources}
 
 ### Rest, Ice and Elevate
 
 After injury, it is recommended to rest, ice and elevate the knee in order to help control swelling, inflammation and pain. This should be continued for at least the first 24 hours post-injury or until severe inflammation is controlled.
 
-### Blood Flow Restriction
+### Blood Flow Restriction {#blood-flow-restriction}
 
 Although, blood flow restriction (BFR) training is an important piece of the CSI Pacific ACL protocol, research specifically investigating the use of BFR in the preoperative phase is still developing. Overall, reviews that have included studies of pre-operative BFR training, point to the lack of research, uncertainty about efficacy in comparison to traditional exercise programs, and a current lack of standardized protocols [@wengle2022; @hasegawa2023].
 
@@ -366,3 +426,8 @@ All feedback is welcome, however here are some considerations that should help i
 - From the perspective of a practitioner: what is missing from this chapter? what questions are you left with? do you feel like this provides the resources and the information needed to implement the rehab?
 - From the perspective of an athlete: Is the information here easy to understand? Does this provide value
 - Please comment on the phase criteria. Is there anything you would add or remove? Ideally, any suggestions are backed by peer-reviewed research
+
+::: {.callout-note .ak-refs collapse="true" icon="false" title="References"}
+::: {#refs}
+:::
+:::
