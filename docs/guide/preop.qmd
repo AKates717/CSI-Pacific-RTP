@@ -227,7 +227,7 @@ cat('</div>\n')  # end flex row
 
 [Pre-Op: Program 1](https://www.teambuildr.com/)
 
-The CSI Pacific pre-op template draws on published protocols [@eitzen2010; @wilk2016; @cunha2022]. The program in TeamBuildr contains every exercise, set, rep and video. This section explains what each part of the program is for, when it starts or progresses, and what to do when the knee reacts. An example weekly schedule is not shown for the Pre-Op phase because the schedule will depend on the length of the pre-op window and will progress accordingly. Instead, @fig-preop-day provides an example of a typical day of pre-op rehabilitation.
+The CSI Pacific pre-op template draws on published protocols [@shaarani2013; @wilk2016; @cunha2022]. The program in TeamBuildr contains every exercise, set, rep and video. This section explains what each part of the program is for, when it starts or progresses, and what to do when the knee reacts. An example weekly schedule is not shown for the Pre-Op phase because the schedule will depend on the length of the pre-op window and will progress accordingly. Instead, @fig-preop-day provides an example of a typical day of pre-op rehabilitation.
 
 ![A typical day of Pre-op ACL rehabilitation. Mobility and activation should be performed 3x per day throughout the phase. The main workout will change daily and weekly. Times are shown as an example of how each day might be structured.](images/phase0_weekly_sched.png){#fig-preop-day .lightbox fig-align="center" width="270"}
 
@@ -265,25 +265,25 @@ Each component of the program plays an important role in preparing the athlete f
 
 ### When the knee reacts
 
-At the start of every session, ensure that the athlete completes the wellness questionnaire, and perform a stroke test to assess swelling [@sturgill2009]. Only progress when the previous session caused no increase in pain or swelling @adams2012. Use the soreness rules below to adjust training [@fees1998; @adams2012]. Soreness in these scenarios refers to pain in the knee joint, not normal muscle soreness. Excessive soreness is indicated by an orange bar on the wellness plots found on the [home page](../../index.qmd) or in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
+At the start of every session, ensure that the athlete completes the wellness questionnaire, and perform a stroke test to assess swelling [@sturgill2009]. Only progress when the previous session caused no increase in pain or swelling @adams2012. Use the pain rules below to adjust training [@fees1998; @adams2012]. Pain in these scenarios refers to pain in the knee joint, not normal muscle soreness. Excessive knee pain is indicated by an orange bar on the wellness plots found on the [home page](../../index.qmd) or in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
 
 ::: ak-table
-+--------------------------------------------------------+--------------------------------------+
-| If there is...                                         | Then...                              |
-+========================================================+======================================+
-| Soreness during the warm-up that settles               | Stay at the current level            |
-+--------------------------------------------------------+--------------------------------------+
-| Soreness during the warm-up that persists              | 2 days off, then drop back one level |
-+--------------------------------------------------------+--------------------------------------+
-| Soreness during the warm-up that settles, then returns | 2 days off, then drop back one level |
-+--------------------------------------------------------+--------------------------------------+
-| Soreness the day after a session                       | 1 day off, and do not progress       |
-+--------------------------------------------------------+--------------------------------------+
-| No excessive soreness                                  | Progress as indicated in the program |
-+--------------------------------------------------------+--------------------------------------+
++----------------------------------------------------+--------------------------------------+
+| If there is...                                     | Then...                              |
++====================================================+======================================+
+| Pain during the warm-up that settles               | Stay at the current level            |
++----------------------------------------------------+--------------------------------------+
+| Pain during the warm-up that persists              | 2 days off, then drop back one level |
++----------------------------------------------------+--------------------------------------+
+| Pain during the warm-up that settles, then returns | 2 days off, then drop back one level |
++----------------------------------------------------+--------------------------------------+
+| Pain the day after a session                       | 1 day off, and do not progress       |
++----------------------------------------------------+--------------------------------------+
+| No excessive knee pain                             | Progress as indicated in the program |
++----------------------------------------------------+--------------------------------------+
 :::
 
-"Days off" applies to Strength (and, in later phases, Plyo, SAQ and running). Mobility and Activation should continue daily, as they help settle the knee.
+"Days off" applies only to **Strength** sessions, or any other session that involves progressive overload. Mobility and Activation should continue daily, as they help settle the knee.
 
 ### Individualizing the program
 
@@ -427,7 +427,7 @@ All feedback is welcome, however here are some considerations that should help i
 - From the perspective of an athlete: Is the information here easy to understand? Does this provide value
 - Please comment on the phase criteria. Is there anything you would add or remove? Ideally, any suggestions are backed by peer-reviewed research
 
-::: {.callout-note .ak-refs collapse="true" icon="false" title="References"}
+:::: {.callout-note .ak-refs collapse="true" icon="false" title="References"}
 ::: {#refs}
 :::
-:::
+::::
