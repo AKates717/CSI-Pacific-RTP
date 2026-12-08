@@ -83,6 +83,9 @@ website:
                 - docs/guide/phase3.qmd
                 - docs/guide/phase4.qmd
                 - docs/guide/phase5.qmd
+            - section: "Resources"
+              contents:
+                - docs/guide/knee-monitoring.qmd
             - docs/guide/references.qmd
 
 

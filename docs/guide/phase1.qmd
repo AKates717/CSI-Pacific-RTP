@@ -20,7 +20,7 @@ The first phase of ACL rehabilitation begins immediately following surgery. The 
 - Re-establish control of the quadriceps muscles
 :::
 
-The goal of this Phase 1 protocol is to support both athlete and practitioner in striking the optimal balance between recovery, strength and mobility while being guided by these goals. **`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in @sec-p1-testing.
+The goal of this Phase 1 protocol is to support both athlete and practitioner in striking the optimal balance between recovery, strength and mobility while being guided by these goals. **`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in [Testing](@sec-p1-testing).
 
 ```{r}
 #Create the table
@@ -111,7 +111,7 @@ Given all of these considerations, how can we actually load the knee to improve 
 
 In general, lower loads/intensities are recommended at this stage of rehab. In the CSI Pacific Program, loads during this phase will mostly lie within the range of 10-20 repetition maximum (RM) with greater proximity to technical failure being a key variable of progressive overload. At these lower loads, volume/frequency must be relatively high in order to achieve desired neuromuscular adaptations. The frequency of training may be increased during this phase, and may even include multiple sessions per day. Session volume may also increase as function improves. The rehabilitation program must also include full body strength training with specific attention in the early phase towards the plantar flexor muscles and non-weight bearing hip and core strengthening exercises.
 
-Lastly, given the difficulties associated with improving muscle activation in early phase ACL rehab, research in recent years has increasingly focused on the inclusion of supplementary strategies designed to allow for mechanical loading and neuromuscular activation without placing excess stress on the graft or PFJ. In the case where these supplementary strategies are robustly supported by research, and involve tools that are available to us at CSI Pacific, they may or may not be included as part of each individual rehabilitation. These include Phase 1 specific recommendations for the use of neuromuscular electrical stimulation (NMES), passive and/or active blood flow restriction (BFR) hydrotherapy, and isometric training. More information and a deeper dive into the research supporting each of the tools are highlighted in @sec-pi-add-resources.
+Lastly, given the difficulties associated with improving muscle activation in early phase ACL rehab, research in recent years has increasingly focused on the inclusion of supplementary strategies designed to allow for mechanical loading and neuromuscular activation without placing excess stress on the graft or PFJ. In the case where these supplementary strategies are robustly supported by research, and involve tools that are available to us at CSI Pacific, they may or may not be included as part of each individual rehabilitation. These include Phase 1 specific recommendations for the use of neuromuscular electrical stimulation (NMES), passive and/or active blood flow restriction (BFR) hydrotherapy, and isometric training. More information and a deeper dive into the research supporting each of the tools are highlighted in @sec-p1-add-resources.
 
 ### Re-Establishing Normal Gait
 
@@ -196,9 +196,9 @@ Below you will find links to your training programs.
 
 [Phase 1: Program 1](https://www.teambuildr.com/)
 
-@fig-1 shows an example weekly schedule for this phase of the rehabilitation. Although it appears very time intensive, sessions 1, 4 and 5 can be done at home and on a flexible schedule.
+@fig-p1-schedule shows an example weekly schedule for this phase of the rehabilitation. Although it appears very time intensive, sessions 1, 4 and 5 can be done at home and on a flexible schedule.
 
-![Example weekly schedule for Phase 1 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase1_weekly_sched.png){#fig-1 .lightbox}
+![Example weekly schedule for Phase 1 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase1_weekly_sched.png){#fig-p1-schedule .lightbox}
 
 When considering changes or further individualization of the program, and to see how these exercises compare to other phases of the rehab, please see the **Exercise Phase Chart** in the book resources. All exercise programming should be done by a CSI Pacific S&C Coach or a physiotherapist.
 
@@ -210,7 +210,7 @@ These programs have been designed by S&C coaches with many years of experience l
 </div>
 ```
 
-## Additional Resources {#sec-pi-add-resources}
+## Additional Resources {#sec-p1-add-resources}
 
 ### Whole Body Fitness and Function
 
