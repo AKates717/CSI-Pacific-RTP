@@ -409,4 +409,19 @@ div.callout.callout-note.ak-refs .callout-title-container {
 }
 
 
+/* ---- Wellness flag badges (match plot_wellness() bar colours) ---- */
+.flag {
+  display: inline-block;
+  min-width: 6.5em;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+.flag-baseline { background: #B3B3B3; color: #111; }   /* gray70 */
+.flag-normal   { background: #666666; color: #fff; }   /* gray40 */
+.flag-decrease { background: #009E73; color: #fff; }
+.flag-amber    { background: #E69F00; color: #111; }
+.flag-red      { background: #D71920; color: #fff; }
 

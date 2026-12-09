@@ -14,7 +14,19 @@ It is important that the timing of these checks remains consistent each day. The
 
 ### Pain
 
-Within the daily wellness questionnaire, the athlete is asked to rate knee pain on a scale from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective and the rating will be unique to each individual, which is why changes in pain score are measured only against each athlete's own prior ratings. Knee pain that is higher than normal is indicated by an orange bar on the wellness plots, which can be found on the [home page](../../index.qmd) and in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
+Within the daily wellness questionnaire, the athlete rates knee pain from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective and a "normal" score will differ between individuals, so each day's score is compared with the athlete's own recent scores, as opposed to a single fixed number. The wellness plots on the [home page](../../index.qmd) and in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd) uses the following colours to indicate pain status:
+
+::: ak-table
+| Colour | Meaning |
+|--------------------|----------------------------------------------------|
+| [Light grey]{.flag .flag-baseline} | Not enough recent entries to set a baseline yet (fewer than 5 in the last 28 days) |
+| [Dark grey]{.flag .flag-normal} | Within the athlete's normal range |
+| [Green]{.flag .flag-decrease} | More than 1 SD below the athlete's recent average |
+| [Amber]{.flag .flag-amber} | More than 1 SD above the recent average, and at least 1 point higher |
+| [Red]{.flag .flag-red} | More than 2 SD above the recent average, or 5/10 or higher |
+:::
+
+The baseline is the average of the athlete's 7 most recent entries, so a score on any given day is compared against recent data, and the baseline will evolve as the knee recovers. This individualized approach comes from athlete monitoring research, where daily scores are routinely compared with each athlete's own baseline using standard-deviation thresholds [@thornton2019; @sands2017]. To our knowledge, this approach has not been tested specifically in ACL rehabilitation, so fixed limits from the ACL literature have also been included. Knee pain of 0–2 is never flagged, in line with the 0–2 range recommended for progressing rehabilitation. A rise of 1 point is treated as a sign of joint overload, and 5/10 or higher is always red, as it exceeds the 4/10 maximum suggested during rehabilitation sessions @buckthorpe2024. A single amber day is intended as a flag for the athlete and rehab team to be aware of, and not as a reason to alter training.
 
 ### Swelling
 
@@ -36,17 +48,47 @@ Assess swelling with the stroke test, a reliable clinical measure of knee effusi
 | 3+    | Too much fluid to move out of the medial side of the knee      |
 :::
 
+```{=html}
+<div class="break-logo">
+  <img src="images/csi-logo-medal-only.png" alt="">
+</div>
+```
+
 ## Before the session
 
-Compare today's daily monitoring with the athlete's recent values before training starts. Only progress when the previous session caused no increase in pain or swelling @adams2012. If pain is higher than normal (an orange bar), the stroke test grade has gone up, or knee circumference has increased by more than 1 cm, do not progress today. Run the session at the current level and use the pain rules below to guide any further changes.
+Compare today's daily monitoring with the athlete's recent values before training starts. Only progress when the previous session caused no increase in pain or swelling [@adams2012; @udpt2021; @buckthorpe2024].
+
+::: ak-table
+| Today's check | Action |
+|----------------------------------------|--------------------------------|
+| Pain [Dark grey]{.flag .flag-normal} or [Green]{.flag .flag-decrease}, and swelling unchanged | Train as programmed. Free to progress. |
+| Pain [Amber]{.flag .flag-amber}, circumference up more than 1 cm, stroke test up a grade, or swelling of 2+ | Train at the current level and monitor closely during the session. Limit progression and novel stimuli. |
+| Pain [Red]{.flag .flag-red} | Do not progress training today. Reduce load or drop back a level. Speak with the lead practitioner to determine if further intervention is needed. |
+:::
+
+```{=html}
+<div class="break-logo">
+  <img src="images/csi-logo-medal-only.png" alt="">
+</div>
+```
 
 ## During the Session
 
-Track how the knee responds during training by comparing the athlete's pain with what they reported in daily monitoring. Use the pain rules below to adjust training [@fees1998; @adams2012]. Pain here refers to pain in the knee joint, not normal muscle soreness.
+Track how the knee responds during training by comparing the athlete's pain with what they reported prior to training. Pain can also be judged against fixed limits, as seen in the table below. Pain here means pain within the knee joint, not normal muscle soreness. Pain at the scar or graft harvest site is common and may be tolerated up to 4/10 @buckthorpe2024.
 
-"Days off" applies only to **Strength** sessions, or any other session that involves progressive overload. Mobility and Activation should continue daily, as they help settle the knee.
+::: ak-table
+| Knee pain during the session | Action |
+|-----------------------|------------------------------------------------------|
+| 0–2 | Continue as planned |
+| 3–4 | Continue, but hold the current load/intensity for remainder of session |
+| ≥ 5 | Modify or discontinue the exercise. |
+:::
 
-When pain or swelling stays elevated across several days, look for the cause before adjusting the program. Common causes are training load in the gym or clinic, activities outside of rehab, and recovery strategies not being followed. Open communication between the athlete and the practitioner is the quickest way to find out which.
+These limits follow the pain-monitoring model, which allows moderate pain during exercise as long as it settles by the following morning [@silbernagel2007; @buckthorpe2024]. An [Amber]{.flag .flag-amber} or [Red]{.flag .flag-red} pain score the following day indicates the session was more than the knee could tolerate (see *Before the session*). When lower-limb loading is reduced, Mobility and Activation sessions, along with recovery modalities, should still continue daily, as they help settle the knee.
+
+## When it doesn't settle
+
+When pain or swelling stays elevated across several days, look for the cause before adjusting the program. Common causes are training load in the gym or clinic, activities outside of rehab, and recovery strategies not being followed. Open communication between the athlete and the practitioner is the quickest way to diagnose the problem.
 
 :::: {.callout-note .ak-refs collapse="true" title="References" icon="false"}
 ::: {#refs}

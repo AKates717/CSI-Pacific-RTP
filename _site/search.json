@@ -95,7 +95,7 @@
     "href": "docs/guide/knee-monitoring.html",
     "title": "Monitoring the Knee",
     "section": "",
-    "text": "How the knee responds to training is the most important guide to progressing a rehab. The checks and rules on this page apply in every phase, and each chapter’s When the knee reacts section links back here.",
+    "text": "Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific rules and checks can be found within each Phase (i.e. the Return to Run guidelines).",
     "crumbs": [
       "ACL Guide",
       "Guide",
@@ -614,5 +614,57 @@
     "title": "Return to Jumping",
     "section": "",
     "text": "Return to Jumping"
+  },
+  {
+    "objectID": "docs/guide/knee-monitoring.html#daily-monitoring",
+    "href": "docs/guide/knee-monitoring.html#daily-monitoring",
+    "title": "Monitoring the Knee",
+    "section": "Daily monitoring",
+    "text": "Daily monitoring\nThe best way to know how the knee is responding to training is to be consistent with daily monitoring. The tools used in this protocol are the daily wellness questionnaire, knee circumference measurement, and the stroke test for swelling. The athlete should get used to filling out the questionnaire and measuring knee circumference on their own. The stroke test is performed and recorded by the practitioner.\nIt is important that the timing of these checks remains consistent each day. The best time to perform the daily monitoring tasks is either first thing in the morning, or right before the primary gym session. Choosing one consistent time and sticking to it will make daily comparisons more accurate, and enable better decision making when alterations to training are necessary. The values obtained each day can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session.\n\nPain\nWithin the daily wellness questionnaire, the athlete rates knee pain from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective and a “normal” score will differ between individuals, so each day’s score is compared with the athlete’s own recent scores, as opposed to a single fixed number. The wellness plots on the home page and in the Health and Wellness dashboard uses the following colours to indicate pain status:\n\n\n\n\n\n\n\n\nColour\nMeaning\n\n\n\n\nLight grey\nNot enough recent entries to set a baseline yet (fewer than 5 in the last 28 days)\n\n\nDark grey\nWithin the athlete’s normal range\n\n\nGreen\nMore than 1 SD below the athlete’s recent average\n\n\nAmber\nMore than 1 SD above the recent average, and at least 1 point higher\n\n\nRed\nMore than 2 SD above the recent average, or 5/10 or higher\n\n\n\n\nThe baseline is the average of the athlete’s 7 most recent entries, so a score on any given day is compared against recent data, and the baseline will evolve as the knee recovers. This individualized approach comes from athlete monitoring research, where daily scores are routinely compared with each athlete’s own baseline using standard-deviation thresholds [1,2]. To our knowledge, this approach has not been tested specifically in ACL rehabilitation, so fixed limits from the ACL literature have also been included. Knee pain of 0–2 is never flagged, in line with the 0–2 range recommended for progressing rehabilitation. A rise of 1 point is treated as a sign of joint overload, and 5/10 or higher is always red, as it exceeds the 4/10 maximum suggested during rehabilitation sessions [3]. A single amber day is intended as a flag for the athlete and rehab team to be aware of, and not as a reason to alter training.\n\n\nSwelling\n\nKnee circumference\nAthletes can also track swelling on their own. Sitting with the knee fully straight, measure the circumference of the knee 1 cm above the top of the kneecap. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress [4].\n\n\nStroke Test\nAssess swelling with the stroke test, a reliable clinical measure of knee effusion [5].\n\n\n\n\n\n\n\n\nGrade\nResult\n\n\n\n\nZero\nNo wave of fluid on the downstroke\n\n\nTrace\nSmall wave of fluid on the medial side with the downstroke\n\n\n1+\nLarger bulge on the medial side with the downstroke\n\n\n2+\nFluid returns to the medial side on its own after the upstroke\n\n\n3+\nToo much fluid to move out of the medial side of the knee",
+    "crumbs": [
+      "ACL Guide",
+      "Guide",
+      "Resources",
+      "Monitoring the Knee"
+    ]
+  },
+  {
+    "objectID": "docs/guide/knee-monitoring.html#before-the-session",
+    "href": "docs/guide/knee-monitoring.html#before-the-session",
+    "title": "Monitoring the Knee",
+    "section": "Before the session",
+    "text": "Before the session\nCompare today’s daily monitoring with the athlete’s recent values before training starts. Only progress when the previous session caused no increase in pain or swelling [3,6,7].\n\n\n\n\n\n\n\n\nToday’s check\nAction\n\n\n\n\nPain Dark grey or Green, and swelling unchanged\nTrain as programmed. Free to progress.\n\n\nPain Amber, circumference up more than 1 cm, stroke test up a grade, or swelling of 2+\nTrain at the current level and monitor closely during the session. Limit progression and novel stimuli.\n\n\nPain Red\nDo not progress training today. Reduce load or drop back a level. Speak with the lead practitioner to determine if further intervention is needed.",
+    "crumbs": [
+      "ACL Guide",
+      "Guide",
+      "Resources",
+      "Monitoring the Knee"
+    ]
+  },
+  {
+    "objectID": "docs/guide/knee-monitoring.html#during-the-session",
+    "href": "docs/guide/knee-monitoring.html#during-the-session",
+    "title": "Monitoring the Knee",
+    "section": "During the Session",
+    "text": "During the Session\nTrack how the knee responds during training by comparing the athlete’s pain with what they reported prior to training. Pain can also be judged against fixed limits, as seen in the table below. Pain here means pain within the knee joint, not normal muscle soreness. Pain at the scar or graft harvest site is common and may be tolerated up to 4/10 [3].\n\n\n\n\n\n\n\n\nKnee pain during the session\nAction\n\n\n\n\n0–2\nContinue as planned\n\n\n3–4\nContinue, but hold the current load/intensity for remainder of session\n\n\n≥ 5\nModify or discontinue the exercise.\n\n\n\n\nThese limits follow the pain-monitoring model, which allows moderate pain during exercise as long as it settles by the following morning [3,8]. The next day’s wellness check shows whether it has: an Amber or Red pain score the following day means the session was more than the knee tolerated (see Before the session). When lower-limb loading is reduced, Mobility and Activation sessions, along with recovery modalities, should still continue daily, as they help settle the knee.",
+    "crumbs": [
+      "ACL Guide",
+      "Guide",
+      "Resources",
+      "Monitoring the Knee"
+    ]
+  },
+  {
+    "objectID": "docs/guide/knee-monitoring.html#when-it-doesnt-settle",
+    "href": "docs/guide/knee-monitoring.html#when-it-doesnt-settle",
+    "title": "Monitoring the Knee",
+    "section": "When it doesn’t settle",
+    "text": "When it doesn’t settle\nWhen pain or swelling stays elevated across several days, look for the cause before adjusting the program. Common causes are training load in the gym or clinic, activities outside of rehab, and recovery strategies not being followed. Open communication between the athlete and the practitioner is the quickest way to find out which.\n\n\n\n\n\n\nNoteReferences\n\n\n\n\n\n\n\n1. Thornton HR, Delaney JA, Duthie GM, Dascombe BJ. Developing Athlete Monitoring Systems in Team Sports: Data Analysis and Visualization. International Journal of Sports Physiology and Performance [Internet]. 2019;14:698–705. https://doi.org/10.1123/ijspp.2018-0169\n\n\n2. Sands WA, Kavanaugh AA, Murray SR, McNeal JR, Jemni M. Modern Techniques and Technologies Applied to Training and Performance Monitoring. International Journal of Sports Physiology and Performance [Internet]. 2017;12. https://doi.org/10.1123/ijspp.2016-0405\n\n\n3. Buckthorpe M, Gokeler A, Herrington L, Hughes M, Grassi A, Wadey R, et al. Optimising the Early-Stage Rehabilitation Process Post-ACL Reconstruction. Sports Medicine [Internet]. 2024;54:49–72. https://doi.org/10.1007/s40279-023-01934-w\n\n\n4. Jakobsen TL, Christensen M, Christensen SS, Olsen M, Bandholm T. Reliability of knee joint range of motion and circumference measurements after total knee arthroplasty: does tester experience matter? Physiotherapy Research International [Internet]. 2010;15:126–34. https://doi.org/10.1002/pri.450\n\n\n5. Sturgill LP, Snyder-Mackler L, Manal TJ, Axe MJ. Interrater Reliability of a Clinical Scale to Assess Knee Joint Effusion. Journal of Orthopaedic & Sports Physical Therapy [Internet]. 2009;39:845–9. https://doi.org/10.2519/jospt.2009.3143\n\n\n6. Adams D, Logerstedt D, Hunter-Giordano A, Axe MJ, Snyder-Mackler L. Current concepts for anterior cruciate ligament reconstruction: A criterion-based rehabilitation progression. Journal of Orthopaedic & Sports Physical Therapy [Internet]. 2012;42:601–14. https://doi.org/10.2519/jospt.2012.3871\n\n\n7. University of Delaware Physical Therapy. Rehabilitation after ACL reconstruction: Practice guidelines. https://cpb-us-w2.wpmucdn.com/sites.udel.edu/dist/c/3448/files/2016/01/UDPT-ACL-Rehab-Guideline-REVISED.pdf; 2021.\n\n\n8. Silbernagel KG, Thomeé R, Eriksson BI, Karlsson J. Continued Sports Activity, Using a Pain-Monitoring Model, during Rehabilitation in Patients with Achilles Tendinopathy: A Randomized Controlled Study. The American Journal of Sports Medicine [Internet]. 2007;35:897–906. https://doi.org/10.1177/0363546506298279",
+    "crumbs": [
+      "ACL Guide",
+      "Guide",
+      "Resources",
+      "Monitoring the Knee"
+    ]
   }
 ]
