@@ -679,63 +679,134 @@ barplot_one_var <- function(data, outcome, unit){
 
 
 
-
+# Individualised wellness flags --------------------------------------------
+# For wellness items where a HIGHER score is WORSE (fatigue, stress,
+# muscle soreness, knee pain), all on a 0-10 scale.
+#
+# Each day is compared with the athlete's own baseline: the mean and SD of
+# their most recent `window` entries from the previous `max_days` days
+# (today is excluded). Using entries rather than calendar days means
+# missed days don't stop the baseline from forming.
+#   Amber = more than 1 SD above baseline (and at least `min_rise` points)
+#   Red   = more than 2 SD above baseline, or at/above `abs_red`
+#           (fixed limits only apply once a baseline exists)
+# Optional fixed limits (used for knee pain, per Buckthorpe et al. 2024):
+#   safe_max: scores at or below this are never flagged
+#   min_rise: amber also requires a rise of at least this many points
+#   abs_red:  scores at or above this are always red
+wellness_flags <- function(dates, values,
+                           window   = 7,   # entries used for the baseline
+                           max_days = 28,  # how far back to look for them
+                           min_n    = 5,   # entries needed before flagging starts
+                           sd_floor = 1,   # stops tiny SDs from over-flagging
+                           safe_max = NA,
+                           min_rise = NA,
+                           abs_red  = NA) {
+  dates <- as.Date(dates)
+  n_obs <- length(values)
+  base_mean <- rep(NA_real_, n_obs)
+  base_sd   <- rep(NA_real_, n_obs)
+  
+  for (i in seq_len(n_obs)) {
+    # Earlier entries within the lookback period, oldest to newest
+    idx  <- which(dates < dates[i] & dates >= dates[i] - max_days & !is.na(values))
+    idx  <- idx[order(dates[idx])]
+    prev <- tail(values[idx], window)   # most recent `window` entries
+    if (length(prev) >= min_n) {
+      base_mean[i] <- mean(prev)
+      base_sd[i]   <- max(sd(prev), sd_floor)
+    }
+  }
+  
+  z <- (values - base_mean) / base_sd
+  
+  flag <- dplyr::case_when(
+    is.na(base_mean)                               ~ "Baseline",
+    !is.na(abs_red) & values >= abs_red            ~ "Red",
+    z < -1                                         ~ "Decrease",
+    !is.na(safe_max) & values <= safe_max          ~ "Normal",
+    z > 2                                          ~ "Red",
+    z > 1 & (is.na(min_rise) |
+               values - base_mean >= min_rise)       ~ "Amber",
+    TRUE                                           ~ "Normal"
+  )
+  
+  colour <- dplyr::case_when(
+    flag == "Red"      ~ "#D71920",   # CSI red
+    flag == "Amber"    ~ "#E69F00",   # amber
+    flag == "Decrease" ~ "#009E73",   # green
+    flag == "Baseline" ~ "gray70",    # not enough history yet
+    TRUE               ~ "gray40"
+  )
+  
+  data.frame(
+    base_mean = base_mean,
+    upper_1sd = base_mean + base_sd,
+    upper_2sd = base_mean + 2 * base_sd,
+    lower_1sd = base_mean - base_sd,
+    z         = z,
+    flag      = flag,
+    colour    = colour
+  )
+}
 
 
 #Wellness Plots
 
-plot_wellness <- function (outcome){
+plot_wellness <- function(outcome) {
   
   v1 <- daily_mon_raw %>%
     arrange(date, timestamp) %>%
-    select(date, timestamp, value = all_of(outcome)) %>%
-    filter(date > daily_mon_most_recent-28) %>%
-    mutate(avg = lag(cummean(value)))
+    select(date, value = all_of(outcome))
   
-  n <- seq_along(v1$value) #just creating a sequence, essentially a row number
-  m <- cumsum(v1$value) /n #this one plus the one above just does a cummean I guess
-  m2 <- cumsum(v1$value * v1$value) / n #
-  v <- (m2 - m * m) * (n / (n - 1)) #
-  s <- sqrt(v) #st dev
-  CoV <- s/m #Cov
+  # Flags use the full history; knee pain adds the fixed limits
+  # from Buckthorpe et al. 2024 (safe at <= 2, +1 point rise, red at >= 5)
+  if (outcome == "knee_soreness") {
+    flags <- wellness_flags(v1$date, v1$value,
+                            safe_max = 2, min_rise = 1, abs_red = 5)
+  } else {
+    flags <- wellness_flags(v1$date, v1$value)
+  }
   
-  v1$CoV <- CoV
+  v1 <- bind_cols(v1, flags) %>%
+    filter(date > daily_mon_most_recent - 28) %>%
+    mutate(date = as.Date(date),
+           tooltip = paste0("<b>", format(date, "%b %d, %Y"), "</b><br>Score: ", value))
   
-  v1 <- v1 %>%
-    mutate(Upper = round(avg + (avg * CoV),2),
-           Lower = round(avg - (avg * CoV),2)) %>%
-    mutate(Flag = case_when(
-      value < Lower ~ "Decrease",
-      value > Upper ~ "Increase",
-      TRUE ~ "Normal"
-    )) %>%
-    mutate(Colour = case_when(
-      Flag == "Normal" ~ "gray40",
-      Flag == "Decrease" ~ "#009E73",
-      Flag == "Increase" ~ "#D55E00"
-    ))
+  # Only draw the SD band and baseline diamond on days that have a baseline
+  # (plotly errors on empty layers, so skip them entirely when there are none)
+  v_base <- filter(v1, !is.na(base_mean))
+  baseline_layers <- if (nrow(v_base) > 0) list(
+    geom_errorbar(data = v_base, aes(ymin = lower_1sd, ymax = upper_1sd),
+                  linewidth = 1, width = 0.5),
+    geom_point(data = v_base, aes(y = base_mean), size = 2, shape = 23,
+               fill = "#0072B2", stroke = .5)
+  )
   
-  p_value <- v1 %>%
-    mutate(date = as.Date(date)) %>%          # or as.Date(timestamp)
-    ggplot(aes(x = date, y = value)) +
-    geom_col(fill = v1$Colour, alpha = 0.9, width = 0.8) +
-    geom_errorbar(aes(ymin = Lower, ymax = Upper), size = 1, width = 0.5) +
-    geom_point(aes(y = avg), size = 2, shape = 23, fill = "#0072B2", stroke = .5) +
-    geom_text(aes(label = value), position = position_stack(vjust = .5), angle = 90, fontface = "bold", color = "white", size = 3) +
-    #scale_x_date(breaks = "1 month", labels = label_date("%b")) + 
-    scale_y_continuous(limits = c(0, 5), oob = oob_squish) +
+  p_value <- ggplot(v1, aes(x = date, y = value)) +
+    geom_col(aes(text = tooltip), fill = v1$colour, alpha = 0.9, width = 0.8) +
+    baseline_layers +
+    geom_text(aes(label = value), position = position_stack(vjust = .5),
+              angle = 90, fontface = "bold", color = "white", size = 3) +
+    scale_y_continuous(limits = c(0, 10), breaks = seq(0, 10, 2), oob = oob_squish) +
     ak_plot_theme() +
-    #labs(x = NULL) +
     theme(axis.title.x = element_blank(),
           axis.title.y = element_blank(),
           axis.text.x = element_blank()
     )
   
-  ggplotly(p_value) %>%
+  p_ly <- ggplotly(p_value, tooltip = "text") %>%
     plotly::config(displayModeBar = FALSE) %>%
-    style(hoverinfo = "skip", traces = c(5)) %>%
-    layout(margin = list(t = 10, b = 0, l = 0))
+    layout(margin = list(t = 10, b = 0, l = 0)) %>%
+    plotly_build()
   
+  # Tooltips on the bars only: skip the band, diamond and number labels
+  p_ly$x$data <- lapply(p_ly$x$data, function(tr) {
+    if (!identical(tr$type, "bar")) tr$hoverinfo <- "skip"
+    tr
+  })
+  
+  p_ly
 }
 
 

@@ -127,16 +127,16 @@ ui <- page_navbar(
               numericInput("sleep_hours", "Hours of Sleep", value = 8, min = 0, max = 24, step = 0.5)
           ),
           div(class = "wellness-field",
-              radioButtons("fatigue", "Fatigue", choices = 1:5, selected = character(0), inline = TRUE)
+              radioButtons("fatigue", "Fatigue", choices = 0:10, selected = character(0), inline = TRUE)
           ),
           div(class = "wellness-field",
-              radioButtons("muscle_soreness", "Muscle Soreness", choices = 1:5, selected = character(0), inline = TRUE)
+              radioButtons("muscle_soreness", "Muscle Soreness", choices = 0:10, selected = character(0), inline = TRUE)
           ),
           div(class = "wellness-field",
-              radioButtons("stress", "Stress", choices = 1:5, selected = character(0), inline = TRUE)
+              radioButtons("stress", "Stress", choices = 0:10, selected = character(0), inline = TRUE)
           ),
           div(class = "wellness-field",
-              radioButtons("knee_soreness", "Knee Soreness", choices = 1:5, selected = character(0), inline = TRUE)
+              radioButtons("knee_soreness", "Knee Soreness", choices = 0:10, selected = character(0), inline = TRUE)
           ),
           div(style = "margin-top:6px; text-align:center;",
               actionButton("submit", "Submit"))

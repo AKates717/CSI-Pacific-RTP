@@ -164,8 +164,8 @@ p_well <- ggplot(today_wellness) +
   geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5) +
   geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5), fontface = "bold", color = "white", size = 8) +
   scale_y_continuous(
-    limits = c(0, 5),
-    breaks = 0:5,
+    limits = c(0, 10),
+    breaks = seq(0, 10, 2),
     expand = expansion(mult = c(0, 0.05)),
     oob = scales::oob_squish
   ) +

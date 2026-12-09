@@ -68,7 +68,7 @@ website:
     
   sidebar:
     - id: guide
-      collapse-level: 3
+      collapse-level: 2
       logo: "../../images/Cover1.jpeg"
       search: true
       contents:

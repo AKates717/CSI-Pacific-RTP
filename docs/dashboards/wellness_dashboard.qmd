@@ -103,8 +103,8 @@ p_well <- ggplot(today_wellness) +
   geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5) +
   geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5), fontface = "bold", color = "white", size = 8) +
   scale_y_continuous(
-    limits = c(0, 5),
-    breaks = 0:5,
+    limits = c(0, 10),
+    breaks = seq(0, 10, 2),
     expand = expansion(mult = c(0, 0.05)),
     oob = scales::oob_squish
   ) +
@@ -202,7 +202,7 @@ p_fatigue <- v1 %>%
   geom_point(aes(y = avg), size = 2, shape = 23, fill = "#0072B2", stroke = .5) +
   geom_text(aes(label = fatigue), position = position_stack(vjust = .5), angle = 90, fontface = "bold", color = "white", size = 3) +
   scale_x_date(breaks = "1 month", labels = label_date("%b")) + 
-  scale_y_continuous(limits = c(0, 5), oob = oob_squish) +
+  scale_y_continuous(limits = c(0, 10), oob = oob_squish) +
   ak_plot_theme() +
   theme(axis.title.x = element_blank(),
         axis.title.y = element_blank()
@@ -251,7 +251,7 @@ p_stress <- v1 %>%
   geom_point(aes(y = avg), size = 2, shape = 23, fill = "#0072B2", stroke = .5) +
   geom_text(aes(label = stress), position = position_stack(vjust = .5), angle = 90, fontface = "bold", color = "white", size = 3) +
   scale_x_date(breaks = "1 month", labels = label_date("%b")) + 
-  scale_y_continuous(limits = c(0, 5), oob = oob_squish) +
+  scale_y_continuous(limits = c(0, 10), oob = oob_squish) +
   ak_plot_theme() +
   theme(axis.title.x = element_blank(),
         axis.title.y = element_blank()
@@ -301,7 +301,7 @@ p_muscle_soreness <- v1 %>%
   geom_point(aes(y = avg), size = 2, shape = 23, fill = "#0072B2", stroke = .5) +
   geom_text(aes(label = muscle_soreness), position = position_stack(vjust = .5), angle = 90, fontface = "bold", color = "white", size = 3) +
   scale_x_date(breaks = "1 month", labels = label_date("%b")) + 
-  scale_y_continuous(limits = c(0, 5), oob = oob_squish) +
+  scale_y_continuous(limits = c(0, 10), oob = oob_squish) +
   ak_plot_theme() +
   theme(axis.title.x = element_blank(),
         axis.title.y = element_blank()
@@ -354,7 +354,7 @@ p_knee_soreness <- v1 %>%
   geom_point(aes(y = avg), size = 2, shape = 23, fill = "#0072B2", stroke = .5) +
   geom_text(aes(label = knee_soreness), position = position_stack(vjust = .5), angle = 90, fontface = "bold", color = "white", size = 3) +
   scale_x_date(breaks = "1 month", labels = label_date("%b")) +
-  scale_y_continuous(limits = c(0, 5), oob = oob_squish) +
+  scale_y_continuous(limits = c(0, 10), oob = oob_squish) +
   ak_plot_theme() +
   theme(axis.title.x = element_blank(),
         axis.title.y = element_blank()

@@ -265,25 +265,7 @@ Each component of the program plays an important role in preparing the athlete f
 
 ### When the knee reacts
 
-At the start of every session, ensure that the athlete completes the wellness questionnaire, and perform a stroke test to assess swelling [@sturgill2009]. Only progress when the previous session caused no increase in pain or swelling @adams2012. Use the pain rules below to adjust training [@fees1998; @adams2012]. Pain in these scenarios refers to pain in the knee joint, not normal muscle soreness. Excessive knee pain is indicated by an orange bar on the wellness plots found on the [home page](../../index.qmd) or in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
-
-::: ak-table
-+----------------------------------------------------+--------------------------------------+
-| If there is...                                     | Then...                              |
-+====================================================+======================================+
-| Pain during the warm-up that settles               | Stay at the current level            |
-+----------------------------------------------------+--------------------------------------+
-| Pain during the warm-up that persists              | 2 days off, then drop back one level |
-+----------------------------------------------------+--------------------------------------+
-| Pain during the warm-up that settles, then returns | 2 days off, then drop back one level |
-+----------------------------------------------------+--------------------------------------+
-| Pain the day after a session                       | 1 day off, and do not progress       |
-+----------------------------------------------------+--------------------------------------+
-| No excessive knee pain                             | Progress as indicated in the program |
-+----------------------------------------------------+--------------------------------------+
-:::
-
-"Days off" applies only to **Strength** sessions, or any other session that involves progressive overload. Mobility and Activation should continue daily, as they help settle the knee.
+General guidelines for how to adjust training when the knee demonstrates reactive pain or swelling can be found in [Monitoring the Knee](knee-monitoring.qmd). In the pre-op phase, sessions that may need to be adjusted are those that challenge the knee with progressive overload of volume and intensity, primarily Strength and BFR. Mobility and activation should continue daily, as they help settle the knee.
 
 ### Individualizing the program
 

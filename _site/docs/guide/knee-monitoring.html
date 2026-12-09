@@ -62,9 +62,17 @@ div.csl-indent {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-8caf6eaa0938078aad3b4e3e78d03e50.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-b1638ddcc617931ab7523b2d9967f0b1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-b1638ddcc617931ab7523b2d9967f0b1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-b1638ddcc617931ab7523b2d9967f0b1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-1ef96afe714fde892753836e02150751.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-1ef96afe714fde892753836e02150751.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-1ef96afe714fde892753836e02150751.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-dashboard/quarto-dashboard.js"></script>
+<script src="../../site_libs/quarto-dashboard/stickythead.js"></script>
+
+
+
+<script src="../../site_libs/quarto-dashboard/web-components.js" type="module"></script>
+<script src="../../site_libs/quarto-dashboard/components.js"></script>
+
 <script src="../../site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -93,61 +101,12 @@ div.csl-indent {
     "search-label": "Search"
   }
 }</script>
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  // Fix bslib navset_card_tab markup so Quarto doesn't rewrite tab hrefs
-  document.querySelectorAll('ul.nav.nav-tabs.card-header-tabs[data-tabsetid]').forEach(ul => {
-
-    // Make <li> look like Bootstrap 5 nav items
-    ul.querySelectorAll('li').forEach(li => li.classList.add('nav-item'));
-
-    // Make <a> look like Bootstrap 5 nav links AND force fragment-only href
-    ul.querySelectorAll('a[role="tab"], a[data-bs-toggle="tab"]').forEach(a => {
-      a.classList.add('nav-link');
-
-      // Force href to be fragment-only (#tab-xxxx-y)
-      const href = a.getAttribute('href') || '';
-      if (href.includes('#')) {
-        a.setAttribute('href', '#' + href.split('#').pop());
-      }
-    });
-
-    // Normalize "active" state: Bootstrap 5 wants active on <a>, not <li>
-    const activeFromA = ul.querySelector('a.active,[aria-selected="true"]');
-    const activeFromLi = ul.querySelector('li.active > a');
-    const activeA = activeFromA || activeFromLi;
-
-    ul.querySelectorAll('li.active').forEach(li => li.classList.remove('active'));
-
-    if (activeA) {
-      ul.querySelectorAll('a').forEach(a => {
-        const on = (a === activeA);
-        a.classList.toggle('active', on);
-        a.setAttribute('aria-selected', on ? 'true' : 'false');
-        if (!on) a.setAttribute('tabindex', '-1'); else a.removeAttribute('tabindex');
-      });
-
-      // Ensure only the matching pane is active/show
-      const tabsetId = ul.getAttribute('data-tabsetid');
-      const container = document.querySelector('.tab-content[data-tabsetid="' + tabsetId + '"]');
-      if (container) {
-        const target = activeA.getAttribute('href'); // now guaranteed "#tab-..."
-        container.querySelectorAll('.tab-pane').forEach(pane => {
-          const on = ('#' + pane.id) === target;
-          pane.classList.toggle('active', on);
-          pane.classList.toggle('show', on);
-        });
-      }
-    }
-  });
-});
-</script>
 
 
-<link rel="stylesheet" href="../../styles.css">
 </head>
 
-<body class="nav-sidebar floating nav-fixed quarto-light">
+<body class="quarto-dashboard nav-sidebar nav-fixed dashboard-fill fullcontent quarto-light">
+
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -177,7 +136,7 @@ document.addEventListener("DOMContentLoaded", () => {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../../docs/guide/index.html" aria-current="page"> 
+    <a class="nav-link" href="../../docs/guide/index.html"> 
 <span class="menu-text">ACL Guide</span></a>
   </li>  
   <li class="nav-item dropdown ">
@@ -260,175 +219,81 @@ document.addEventListener("DOMContentLoaded", () => {
 </div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <a class="flex-grow-1 no-decor" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-          <h1 class="quarto-secondary-nav-title">Monitoring the Knee</h1>
-        </a>     
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
-<!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
-      <a href="../../index.html" class="sidebar-logo-link">
-      <img src="../../../../images/Cover1.jpeg" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../../images/Cover1.jpeg" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
-      </a>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
-        </div>
-        </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../../docs/guide/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Guide</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">The Protocol</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth2 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/preop.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Pre-Operation Phase</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/phase1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Phase 1: Recovery from Surgery</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/phase2.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Phase 2: Strength &amp; Neuromuscular Control</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/phase3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Phase 3: Dynamic Neuromuscular Performance</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/phase4.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Phase 4: Return to Sport</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/phase5.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Phase 5: Return to Performance</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-          <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Resources</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth2 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/knee-monitoring.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Monitoring the Knee</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../docs/guide/references.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">References</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#before-every-session" id="toc-before-every-session" class="nav-link active" data-scroll-target="#before-every-session">Before every session</a>
-  <ul class="collapse">
-  <li><a href="#pain" id="toc-pain" class="nav-link" data-scroll-target="#pain">Pain</a></li>
-  <li><a href="#swelling" id="toc-swelling" class="nav-link" data-scroll-target="#swelling">Swelling</a></li>
-  <li><a href="#knee-circumference" id="toc-knee-circumference" class="nav-link" data-scroll-target="#knee-circumference">Knee circumference</a></li>
-  </ul></li>
-  <li><a href="#when-the-knee-reacts" id="toc-when-the-knee-reacts" class="nav-link" data-scroll-target="#when-the-knee-reacts">When the knee reacts</a></li>
-  </ul>
-</nav>
-    </div>
-<!-- main -->
-<main class="content column-body" id="quarto-document-content">
+<header id="quarto-dashboard-header">
+<nav class="navbar navbar-expand-md slim" data-bs-theme="dark">
+  <div class="navbar-container container-fluid">
+    <button class="navbar-toggler hidden" type="button" data-bs-toggle="collapse" data-bs-target="#dashboard-collapse" aria-controls="dashboard-collapse" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>    
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title d-none d-lg-block">Monitoring the Knee</h1>
+
+    <div class="navbar-brand-container">
+
+
+      <div class="navbar-title">
+        <div class="navbar-title-text"><a href="#">Monitoring the Knee</a></div>
+        
+        
+      </div>
+    </div>
 </div>
+</nav>
+</header></header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar quarto-dashboard-content bslib-gap-spacing html-fill-container bslib-page-fill">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+<!-- main -->
 
-
-
-<div class="quarto-title-meta column-body">
-
-    
-  
-    
-  </div>
-  
-
-
-</header>
-
-
-<p>How the knee responds to training is the most important guide to progressing a rehab. The checks and rules on this page apply in every phase, and each chapter’s <em>When the knee reacts</em> section links back here.</p>
-<section id="before-every-session" class="level2">
-<h2 class="anchored" data-anchor-id="before-every-session">Before every session</h2>
-<section id="pain" class="level3">
-<h3 class="anchored" data-anchor-id="pain">Pain</h3>
-<p>The athlete rates knee pain in the daily wellness questionnaire on a scale from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective, so consistency matters: complete the questionnaire at the same time every day, either first thing in the morning or at the start of the rehab session. Excessive knee pain is shown by an orange bar on the wellness plots on the <a href="../../index.html">home page</a> and in the <a href="../../docs/dashboards/wellness_dashboard.html">Health and Wellness dashboard</a>.</p>
-</section>
-<section id="swelling" class="level3">
-<h3 class="anchored" data-anchor-id="swelling">Swelling</h3>
-<p>Assess swelling with the stroke test, a reliable clinical measure of knee effusion <span class="citation" data-cites="sturgill2009">[<a href="#ref-sturgill2009" role="doc-biblioref">1</a>]</span>.</p>
-<div class="ak-table">
+<p>Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific rules and checks can be found within each Phase (i.e.&nbsp;the Return to Run guidelines).</p>
+<div class="bslib-grid-item html-fill-item bslib-grid" data-layout="fill" style="display: grid; grid-template-rows: minmax(3em, 1fr) minmax(3em, max-content) minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr) minmax(3em, 1fr) minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>The best way to know how the knee is responding to training is to be consistent with daily monitoring. The tools used in this protocol are the daily wellness questionnaire, knee circumference measurement, and the stroke test for swelling. The athlete should get used to filling out the questionnaire and measuring knee circumference on their own. The stroke test is performed and recorded by the practitioner.</p>
+<p>It is important that the timing of these checks remains consistent each day. The best time to perform the daily monitoring tasks is either first thing in the morning, or right before the primary gym session. Choosing one consistent time and sticking to it will make daily comparisons more accurate, and enable better decision making when alterations to training are necessary. The values obtained each day can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session.</p>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div><div class="bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>Within the daily wellness questionnaire, the athlete is asked to rate knee pain on a scale from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective and the rating will be unique to each individual, which is why changes in pain score are measured only against each athlete’s own prior ratings. Knee pain that is higher than normal is indicated by an orange bar on the wellness plots, which can be found on the <a href="../../index.html">home page</a> and in the <a href="../../docs/dashboards/wellness_dashboard.html">Health and Wellness dashboard</a>.</p>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div><div class="bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content) minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>Athletes can also track swelling on their own. Sitting with the knee fully straight, measure the circumference of the knee 1 cm above the top of the kneecap. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress <span class="citation" data-cites="jakobsen2010">[<a href="#ref-jakobsen2010" role="doc-biblioref">1</a>]</span>.</p>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="bslib-grid" style="display: grid; grid-template-columns: minmax(3em, 1fr);
+grid-auto-rows: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>Assess swelling with the stroke test, a reliable clinical measure of knee effusion <span class="citation" data-cites="sturgill2009">[<a href="#ref-sturgill2009" role="doc-biblioref">2</a>]</span>.</p>
+<div class="ak-table html-fill-item html-fill-container">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 46%">
-<col style="width: 53%">
+<col style="width: 9%">
+<col style="width: 90%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -460,87 +325,79 @@ document.addEventListener("DOMContentLoaded", () => {
 </tbody>
 </table>
 </div>
-</section>
-<section id="knee-circumference" class="level3">
-<h3 class="anchored" data-anchor-id="knee-circumference">Knee circumference</h3>
-<p>Athletes can also track swelling on their own. Sitting with the knee fully straight, measure the circumference of the knee 1 cm above the top of the kneecap. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress <span class="citation" data-cites="jakobsen2010">[<a href="#ref-jakobsen2010" role="doc-biblioref">2</a>]</span>.</p>
-</section>
-</section>
-<section id="when-the-knee-reacts" class="level2">
-<h2 class="anchored" data-anchor-id="when-the-knee-reacts">When the knee reacts</h2>
-<p>Only progress when the previous session caused no increase in pain or swelling <span class="citation" data-cites="adams2012">[<a href="#ref-adams2012" role="doc-biblioref">3</a>]</span>. Use the pain rules below to adjust training <span class="citation" data-cites="fees1998 adams2012">[<a href="#ref-adams2012" role="doc-biblioref">3</a>,<a href="#ref-fees1998" role="doc-biblioref">4</a>]</span>. Pain here refers to pain in the knee joint, not normal muscle soreness.</p>
-<div class="ak-table">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 57%">
-<col style="width: 42%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>If there is…</th>
-<th>Then…</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Pain during the warm-up that settles</td>
-<td>Stay at the current level</td>
-</tr>
-<tr class="even">
-<td>Pain during the warm-up that persists</td>
-<td>2 days off, then drop back one level</td>
-</tr>
-<tr class="odd">
-<td>Pain during the warm-up that settles, then returns</td>
-<td>2 days off, then drop back one level</td>
-</tr>
-<tr class="even">
-<td>Pain the day after a session</td>
-<td>1 day off, and do not progress</td>
-</tr>
-<tr class="odd">
-<td>No excessive knee pain</td>
-<td>Progress as indicated in the program</td>
-</tr>
-</tbody>
-</table>
 </div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+</div>
+</div>
+<div class="bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>Compare today’s daily monitoring with the athlete’s recent values before training starts. Only progress when the previous session caused no increase in pain or swelling <span class="citation" data-cites="adams2012">[<a href="#ref-adams2012" role="doc-biblioref">3</a>]</span>. If pain is higher than normal (an orange bar), the stroke test grade has gone up, or knee circumference has increased by more than 1 cm, do not progress today. Run the session at the current level and use the pain rules below to guide any further changes.</p>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
+</div>
+<div class="bslib-grid" style="display: grid; grid-template-rows: minmax(3em, max-content); grid-auto-columns: minmax(0, 1fr);">
+<div class="card bslib-card html-fill-container" data-fill="false" data-bslib-card-init="" data-require-bs-caller="card()" data-full-screen="false">
+<div class="card-body html-fill-item html-fill-container">
+<p>Track how the knee responds during training by comparing the athlete’s pain with what they reported in daily monitoring. Use the pain rules below to adjust training <span class="citation" data-cites="fees1998 adams2012">[<a href="#ref-adams2012" role="doc-biblioref">3</a>,<a href="#ref-fees1998" role="doc-biblioref">4</a>]</span>. Pain here refers to pain in the knee joint, not normal muscle soreness.</p>
 <p>“Days off” applies only to <strong>Strength</strong> sessions, or any other session that involves progressive overload. Mobility and Activation should continue daily, as they help settle the knee.</p>
 <p>When pain or swelling stays elevated across several days, look for the cause before adjusting the program. Common causes are training load in the gym or clinic, activities outside of rehab, and recovery strategies not being followed. Open communication between the athlete and the practitioner is the quickest way to find out which.</p>
 <div class="ak-refs callout callout-style-default callout-note no-icon callout-titled" title="References">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
+<div class="callout-header d-flex align-content-center collapsed html-fill-item html-fill-container" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container html-fill-item html-fill-container">
 <i class="callout-icon no-icon"></i>
 </div>
-<div class="callout-title-container flex-fill">
+<div class="callout-title-container flex-fill html-fill-item html-fill-container">
 <span class="screen-reader-only">Note</span>References
 </div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end html-fill-item html-fill-container"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<div id="refs" class="references csl-bib-body" role="list">
-<div id="ref-sturgill2009" class="csl-entry" role="listitem">
-1. Sturgill LP, Snyder-Mackler L, Manal TJ, Axe MJ. Interrater Reliability of a Clinical Scale to Assess Knee Joint Effusion. Journal of Orthopaedic &amp; Sports Physical Therapy [Internet]. 2009;39:845–9. <a href="https://doi.org/10.2519/jospt.2009.3143">https://doi.org/10.2519/jospt.2009.3143</a>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse html-fill-item html-fill-container">
+<div class="callout-body-container callout-body html-fill-item html-fill-container">
+<div id="refs" class="references csl-bib-body html-fill-item html-fill-container" role="list">
+<div id="ref-jakobsen2010" class="csl-entry html-fill-item html-fill-container" role="listitem">
+1. Jakobsen TL, Christensen M, Christensen SS, Olsen M, Bandholm T. Reliability of knee joint range of motion and circumference measurements after total knee arthroplasty: does tester experience matter? Physiotherapy Research International [Internet]. 2010;15:126–34. <a href="https://doi.org/10.1002/pri.450">https://doi.org/10.1002/pri.450</a>
 </div>
-<div id="ref-jakobsen2010" class="csl-entry" role="listitem">
-2. Jakobsen TL, Christensen M, Christensen SS, Olsen M, Bandholm T. Reliability of knee joint range of motion and circumference measurements after total knee arthroplasty: does tester experience matter? Physiotherapy Research International [Internet]. 2010;15:126–34. <a href="https://doi.org/10.1002/pri.450">https://doi.org/10.1002/pri.450</a>
+<div id="ref-sturgill2009" class="csl-entry html-fill-item html-fill-container" role="listitem">
+2. Sturgill LP, Snyder-Mackler L, Manal TJ, Axe MJ. Interrater Reliability of a Clinical Scale to Assess Knee Joint Effusion. Journal of Orthopaedic &amp; Sports Physical Therapy [Internet]. 2009;39:845–9. <a href="https://doi.org/10.2519/jospt.2009.3143">https://doi.org/10.2519/jospt.2009.3143</a>
 </div>
-<div id="ref-adams2012" class="csl-entry" role="listitem">
+<div id="ref-adams2012" class="csl-entry html-fill-item html-fill-container" role="listitem">
 3. Adams D, Logerstedt D, Hunter-Giordano A, Axe MJ, Snyder-Mackler L. Current concepts for anterior cruciate ligament reconstruction: A criterion-based rehabilitation progression. Journal of Orthopaedic &amp; Sports Physical Therapy [Internet]. 2012;42:601–14. <a href="https://doi.org/10.2519/jospt.2012.3871">https://doi.org/10.2519/jospt.2012.3871</a>
 </div>
-<div id="ref-fees1998" class="csl-entry" role="listitem">
+<div id="ref-fees1998" class="csl-entry html-fill-item html-fill-container" role="listitem">
 4. Fees M, Decker T, Snyder-Mackler L, Axe MJ. Upper Extremity Weight-Training Modifications for the Injured Athlete. The American Journal of Sports Medicine [Internet]. 1998;26:732–42. <a href="https://doi.org/10.1177/03635465980260052301">https://doi.org/10.1177/03635465980260052301</a>
 </div>
 </div>
 </div>
 </div>
 </div>
+</div>
+<bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
+    <template>Expand</template>
+    <span class="bslib-full-screen-enter badge rounded-pill">
+        <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" style="height:1em;width:1em;" aria-hidden="true" role="img"><path d="M20 5C20 4.4 19.6 4 19 4H13C12.4 4 12 3.6 12 3C12 2.4 12.4 2 13 2H21C21.6 2 22 2.4 22 3V11C22 11.6 21.6 12 21 12C20.4 12 20 11.6 20 11V5ZM4 19C4 19.6 4.4 20 5 20H11C11.6 20 12 20.4 12 21C12 21.6 11.6 22 11 22H3C2.4 22 2 21.6 2 21V13C2 12.4 2.4 12 3 12C3.6 12 4 12.4 4 13V19Z"></path></svg>
+    </span>
+</bslib-tooltip><script data-bslib-card-init="">bslib.Card.initializeAllCards();</script></div>
 
 
-</section>
+<div id="3ade8a4a-fb1d-4a6c-8409-ac45482d5fc9" class="hidden">
 
-</main> <!-- /main -->
+</div>
+</div>
+</div>
+
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -628,11 +485,6 @@ document.addEventListener("DOMContentLoaded", () => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
-            // target, if specified
-            link.setAttribute("target", "_blank");
-            if (link.getAttribute("rel") === null) {
-              link.setAttribute("rel", "noopener");
-            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -961,6 +813,14 @@ document.addEventListener("DOMContentLoaded", () => {
   </div>
 </footer>
 
+<script type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (_event) {
+  if (window.bslib.Card) {
+    window.bslib.Card.initializeAllCards();
+  }
+}); 
+</script>
+  
 
 
 

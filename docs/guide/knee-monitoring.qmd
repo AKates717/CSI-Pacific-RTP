@@ -4,23 +4,25 @@ bibliography: references.bib
 csl: sports-medicine.csl
 ---
 
-Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific rules and checks can be found within each Phase (i.e. Return to Run guidelines).
+Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific rules and checks can be found within each Phase (i.e. the Return to Run guidelines).
 
 ## Daily monitoring
 
 The best way to know how the knee is responding to training is to be consistent with daily monitoring. The tools used in this protocol are the daily wellness questionnaire, knee circumference measurement, and the stroke test for swelling. The athlete should get used to filling out the questionnaire and measuring knee circumference on their own. The stroke test is performed and recorded by the practitioner.
 
-Consistency of timing is important. The best time to perform the daily monitoring tasks is either first thing in the morning, or right before the primary gym session. Choosing one consistent time and sticking to it will make daily comparisons more accurate, and enable better decision making when alterations to training are necessary. The values obtained each morning can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session.
+It is important that the timing of these checks remains consistent each day. The best time to perform the daily monitoring tasks is either first thing in the morning, or right before the primary gym session. Choosing one consistent time and sticking to it will make daily comparisons more accurate, and enable better decision making when alterations to training are necessary. The values obtained each day can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session.
 
 ### Pain
 
 Within the daily wellness questionnaire, the athlete is asked to rate knee pain on a scale from 0 (no pain) to 10 (worst pain imaginable). Pain is subjective and the rating will be unique to each individual, which is why changes in pain score are measured only against each athlete's own prior ratings. Knee pain that is higher than normal is indicated by an orange bar on the wellness plots, which can be found on the [home page](../../index.qmd) and in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd).
 
-### Knee circumference
+### Swelling
+
+#### Knee circumference
 
 Athletes can also track swelling on their own. Sitting with the knee fully straight, measure the circumference of the knee 1 cm above the top of the kneecap. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress @jakobsen2010.
 
-### Swelling
+#### Stroke Test
 
 Assess swelling with the stroke test, a reliable clinical measure of knee effusion @sturgill2009.
 
@@ -36,21 +38,11 @@ Assess swelling with the stroke test, a reliable clinical measure of knee effusi
 
 ## Before the session
 
+Compare today's daily monitoring with the athlete's recent values before training starts. Only progress when the previous session caused no increase in pain or swelling @adams2012. If pain is higher than normal (an orange bar), the stroke test grade has gone up, or knee circumference has increased by more than 1 cm, do not progress today. Run the session at the current level and use the pain rules below to guide any further changes.
+
 ## During the Session
 
-The best way to track how an athlete is responding to an on-going training session is to compare their pain score to what they reported in daily monitoring.
-
-Only progress when the previous session caused no increase in pain or swelling @adams2012. Use the pain rules below to adjust training [@fees1998; @adams2012]. Pain here refers to pain in the knee joint, not normal muscle soreness.
-
-::: ak-table
-| If there is... | Then... |
-|-----------------------------------------|-------------------------------|
-| Pain during the warm-up that settles | Stay at the current level |
-| Pain during the warm-up that persists | 2 days off, then drop back one level |
-| Pain during the warm-up that settles, then returns | 2 days off, then drop back one level |
-| Pain the day after a session | 1 day off, and do not progress |
-| No knee pain | Progress as indicated in the program |
-:::
+Track how the knee responds during training by comparing the athlete's pain with what they reported in daily monitoring. Use the pain rules below to adjust training [@fees1998; @adams2012]. Pain here refers to pain in the knee joint, not normal muscle soreness.
 
 "Days off" applies only to **Strength** sessions, or any other session that involves progressive overload. Mobility and Activation should continue daily, as they help settle the knee.
 
