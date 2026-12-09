@@ -118,26 +118,13 @@ wellness_summary <- wellness_summary %>%
 
 
 today <- daily_mon_raw %>%
-  filter(as.Date(date) == lubridate::today(tzone = "America/Toronto")) %>%
+  filter(as.Date(date) == lubridate::today(tzone = "America/Vancouver")) %>%
   select(-timestamp) %>%
   pivot_longer(-date, names_to = "variable", values_to = "value")
 
 today2 <- left_join(today, wellness_summary, by = "variable")
 
-today_wellness <- today2 %>%
-  filter(variable != "hours_of_sleep") %>%
-  mutate(var_label = pretty_var(variable)) %>%
-  mutate(var_label = var_label %>% fct_relevel(c("Fatigue", "Stress", "Muscle Soreness", "Knee Soreness")) %>% fct_rev()) %>%
-  mutate(Flag = case_when(
-    value < lower ~ "Decrease",
-    value > upper ~ "Increase",
-    TRUE ~ "Normal"
-  )) %>%
-  mutate(Colour = case_when(
-    Flag == "Normal" ~ "gray40",
-    Flag == "Decrease" ~ "#009E73",
-    Flag == "Increase" ~ "#D55E00"
-  ))
+today_wellness <- wellness_today()
 
 today_sleep <- today2 %>%
   filter(variable == "hours_of_sleep") %>%

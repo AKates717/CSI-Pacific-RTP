@@ -751,9 +751,42 @@ wellness_flags <- function(dates, values,
 }
 
 
+
+# Today's wellness flags for the snapshot plot ------------------------------
+# Same individualised logic as plot_wellness(), one row per wellness item.
+wellness_today <- function(day = lubridate::today(tzone = "America/Vancouver")) {
+  
+  wellness_vars <- c("fatigue", "stress", "muscle_soreness", "knee_soreness")
+  wellness_hist <- daily_mon_raw %>% arrange(date, timestamp)
+  
+  bind_rows(lapply(wellness_vars, function(v) {
+    f <- if (v == "knee_soreness") {
+      wellness_flags(wellness_hist$date, wellness_hist[[v]],
+                     safe_max = 2, min_rise = 1, abs_red = 5)
+    } else {
+      wellness_flags(wellness_hist$date, wellness_hist[[v]])
+    }
+    data.frame(date = as.Date(wellness_hist$date), variable = v,
+               value = wellness_hist[[v]]) %>%
+      bind_cols(f)
+  })) %>%
+    filter(date == as.Date(day)) %>%
+    transmute(variable, value,
+              mean = base_mean, lower = lower_1sd, upper = upper_1sd,
+              Flag = flag, Colour = colour) %>%
+    mutate(var_label = pretty_var(variable) %>%
+             forcats::fct_relevel(c("Fatigue", "Stress", "Muscle Soreness", "Knee Soreness")) %>%
+             forcats::fct_rev())
+}
+
+
+
+
+
+
 #Wellness Plots
 
-plot_wellness <- function(outcome) {
+plot_wellness <- function(outcome, days = 28, show_dates = FALSE) {
   
   v1 <- daily_mon_raw %>%
     arrange(date, timestamp) %>%
@@ -769,9 +802,13 @@ plot_wellness <- function(outcome) {
   }
   
   v1 <- bind_cols(v1, flags) %>%
-    filter(date > daily_mon_most_recent - 28) %>%
     mutate(date = as.Date(date),
-           tooltip = paste0("<b>", format(date, "%b %d, %Y"), "</b><br>Score: ", value))
+           tooltip = paste0("<b>", format(date, "%b %e, %Y"), "</b><br>Score: ", value))
+  
+  # Show only the most recent `days` (use days = Inf for the full history)
+  if (is.finite(days)) {
+    v1 <- filter(v1, date > max(date) - days)
+  }
   
   # Only draw the SD band and baseline diamond on days that have a baseline
   # (plotly errors on empty layers, so skip them entirely when there are none)
@@ -783,6 +820,13 @@ plot_wellness <- function(outcome) {
                fill = "#0072B2", stroke = .5)
   )
   
+  # Month labels on the x-axis for longer views; hidden on the home page
+  x_axis <- if (show_dates) {
+    scale_x_date(breaks = "1 month", labels = scales::label_date("%b"))
+  } else {
+    theme(axis.text.x = element_blank())
+  }
+  
   p_value <- ggplot(v1, aes(x = date, y = value)) +
     geom_col(aes(text = tooltip), fill = v1$colour, alpha = 0.9, width = 0.8) +
     baseline_layers +
@@ -791,9 +835,8 @@ plot_wellness <- function(outcome) {
     scale_y_continuous(limits = c(0, 10), breaks = seq(0, 10, 2), oob = oob_squish) +
     ak_plot_theme() +
     theme(axis.title.x = element_blank(),
-          axis.title.y = element_blank(),
-          axis.text.x = element_blank()
-    )
+          axis.title.y = element_blank()) +
+    x_axis
   
   p_ly <- ggplotly(p_value, tooltip = "text") %>%
     plotly::config(displayModeBar = FALSE) %>%
