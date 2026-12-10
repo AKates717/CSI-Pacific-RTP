@@ -18,7 +18,7 @@ Within the daily wellness questionnaire, the athlete rates knee pain from 0 (no 
 
 ::: ak-table
 | Colour | Meaning |
-|-----------------------|------------------------------------------------|
+|------------------------|------------------------------------------------|
 | [Light grey]{.flag .flag-baseline} | Not enough recent entries to set a baseline yet (fewer than 5 in the last 28 days) |
 | [Dark grey]{.flag .flag-normal} | Within the athlete's normal range |
 | [Green]{.flag .flag-decrease} | More than 1 SD below the athlete's recent average |
@@ -33,6 +33,19 @@ The baseline is the average of the athlete's 7 most recent entries, so a score o
 #### Knee circumference
 
 Sitting with the knee fully straight, use a flexible measuring tape to measure the circumference of the knee 1 cm above the top of the kneecap. A simple way to find the same spot each day is to place the measuring tape one pinky finger-width above the top of the kneecap. This will be roughly 1cm, though the exact distance matters less than measuring at the same spot every time, and removes the need to mark the spot with a pen. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress @jakobsen2010.
+
+Each measurement is compared with the average of the athlete's recent measurements, and shown in the **Swelling** tab on the [home page](../../index.qmd) and in the [Health and Wellness dashboard](../dashboards/wellness_dashboard.qmd):
+
+::: ak-table
+| Colour | Meaning |
+|-------------------------|-----------------------------------------------|
+| [Light grey]{.flag .flag-baseline} | Not enough recent measurements to set baseline (\< 3) |
+| [Dark grey]{.flag .flag-normal} | Within 1 cm of the athlete's recent average |
+| [Green]{.flag .flag-decrease} | More than 1 cm below the recent average |
+| [Amber]{.flag .flag-amber} | More than 1 cm above the recent average |
+:::
+
+Unlike pain, there is no red flag for circumference. An amber flag should be read alongside the stroke test and the athlete's pain before training is adjusted.
 
 #### Stroke test
 

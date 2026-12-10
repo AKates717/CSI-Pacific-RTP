@@ -20,7 +20,7 @@ The first phase of ACL rehabilitation begins immediately following surgery. The 
 - Re-establish control of the quadriceps muscles
 :::
 
-The goal of this Phase 1 protocol is to support both athlete and practitioner in striking the optimal balance between recovery, strength and mobility while being guided by these goals. **`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in [Testing](@sec-p1-testing).
+The goal of this Phase 1 protocol is to support both athlete and practitioner in striking the optimal balance between recovery, strength and mobility while being guided by these goals. **`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found below in the [Testing](#sec-p1-testing) section.
 
 ```{r}
 #Create the table
@@ -91,9 +91,9 @@ High-quality early-stage rehab is crucial for overcoming major aspects of dysfun
 
 Pain and swelling are two signs of inflammation that are to be expected following ACLR, and must be managed appropriately in order to improve both acute and long-term outcomes @lattermann2017. Pain and swelling are known to affect joint proprioception @hurley1997, to increase arthrogenic muscular inhibition (AMI) [@lepley2021; @norte2021] , and to mechanically prevent full joint ROM. This means that the pain and swelling that exists following surgery will prevent the athlete from being able to fully flex/extend their knee, will reduce the ability to contract the muscles, and will cause decreased awareness of body/joint position, movement and force production @riemann2002.
 
-Agreed upon interventions for addressing pain and swelling in this phase include the use of cryotherapy (ice), compression and elevation @buckthorpe2024. Cryotherapy during the first 3 days following surgery has been shown to decrease pain, and reduce medication use @kotsifaki2023. Compressive cryotherapy, for example, with the use of a GameReady device , if available, may be more effective at reducing pain and also may have a small effect on swelling reduction in comparison to cryotherapy alone. Active ROM tasks, discussed in the following section might also lead to decreased pain and swelling due to increased venous blood return @buckthorpe2024.
+Effective interventions for addressing pain and swelling in this phase include the use of cryotherapy (ice), compression and elevation @buckthorpe2024. Cryotherapy during the first 3 days following surgery has been shown to decrease pain, and reduce medication use @kotsifaki2023. Compressive cryotherapy, for example, with the use of a GameReady device , if available, may be more effective at reducing pain and also may have a small effect on swelling reduction in comparison to cryotherapy alone. Active ROM tasks, discussed in the following section might also lead to decreased pain and swelling due to increased venous blood return @buckthorpe2024.
 
-In order to effectively progress, it is important to monitor both pain and swelling. Monitoring of pain can be a difficult task, given that it is subjective and highly unique to each individual, however standardization of assessment can improve consistency. The daily wellness questionnaire included with the CSI Pacific ACL Rehab Guide uses an 11-point numeric rating scale from 0 (absence of pain) to 10 (worst pain imaginable). The single easiest step to maintain consistency and reliability would be to complete the questionnaire at a consistent time of day: either first thing in the morning or immediately at the start of rehab sessions. Given the subjective nature of pain, knee pain score has not been included as an official criteria for progression from Phase 1 to Phase 2, although monitoring of pain throughout the rehab is crucial. Practitioners may wish to include pain as a criteria in some cases, and if so, a rating of \<2/10 has been recommended as a criterion for clearing phase 1 [@buckthorpe2020]. Swelling should also be monitored regularly, especially during Phase 1 of rehabilitation. The Stroke test has been included in Phase 1 Criteria given that it has been shown to be a reliable indicator of swelling @sturgill2009. A detailed description of this test can be found in the @sec-p1-testing section. Knee circumference measurements are another simple tool that we recommend, given that it is a simple test for the patient to implement on their own. In a seated position with the knee in full extension, the patient measures the circumference of the knee, 1cm proximal to the superior pole of the patella @jakobsen2010. Changes exceeding 1cm can be regarded as a clinically significant indicator of joint stress. When sustained increases in swelling and soreness occur, it is important to consider load management strategies. Effective communication between the patient and practitioner can help to determine the causes which could be related to workload in the gym/clinic, activities outside the clinic or sub-optimal use of recovery interventions.
+In order to effectively progress, it is important to monitor both pain and swelling. Monitoring of pain can be a difficult task, given that it is subjective and highly unique to each individual, however standardization of assessment can improve consistency. The daily wellness questionnaire included with the CSI Pacific ACL Rehab Guide uses an 11-point numeric rating scale from 0 (absence of pain) to 10 (worst pain imaginable). The single easiest step to maintain consistency and reliability would be to complete the questionnaire at a consistent time of day: either first thing in the morning or immediately at the start of rehab sessions. Given the subjective nature of pain, knee pain score has not been included as an official criteria for progression from Phase 1 to Phase 2, although monitoring of pain throughout the rehab is crucial. Practitioners may wish to include pain as a criteria in some cases, and if so, a rating of \<2/10 has been recommended as a criterion for clearing phase 1 [@buckthorpe2020]. Swelling should also be monitored regularly, especially during Phase 1 of rehabilitation. The Stroke test has been included in Phase 1 Criteria given that it has been shown to be a reliable indicator of swelling @sturgill2009. A detailed description of this test can be found in the [Testing](#sec-p1-testing) section. Knee circumference measurements are another simple tool that we recommend, given that it is a simple test for the patient to implement on their own. In a seated position with the knee in full extension, the patient measures the circumference of the knee, 1cm proximal to the superior pole of the patella @jakobsen2010. Changes exceeding 1cm can be regarded as a clinically significant indicator of joint stress. When sustained increases in swelling and soreness occur, it is important to consider load management strategies. Effective communication between the patient and practitioner can help to determine the causes which could be related to workload in the gym/clinic, activities outside the clinic or sub-optimal use of recovery interventions.
 
 ### Knee Mobility
 
@@ -111,7 +111,7 @@ Given all of these considerations, how can we actually load the knee to improve 
 
 In general, lower loads/intensities are recommended at this stage of rehab. In the CSI Pacific Program, loads during this phase will mostly lie within the range of 10-20 repetition maximum (RM) with greater proximity to technical failure being a key variable of progressive overload. At these lower loads, volume/frequency must be relatively high in order to achieve desired neuromuscular adaptations. The frequency of training may be increased during this phase, and may even include multiple sessions per day. Session volume may also increase as function improves. The rehabilitation program must also include full body strength training with specific attention in the early phase towards the plantar flexor muscles and non-weight bearing hip and core strengthening exercises.
 
-Lastly, given the difficulties associated with improving muscle activation in early phase ACL rehab, research in recent years has increasingly focused on the inclusion of supplementary strategies designed to allow for mechanical loading and neuromuscular activation without placing excess stress on the graft or PFJ. In the case where these supplementary strategies are robustly supported by research, and involve tools that are available to us at CSI Pacific, they may or may not be included as part of each individual rehabilitation. These include Phase 1 specific recommendations for the use of neuromuscular electrical stimulation (NMES), passive and/or active blood flow restriction (BFR) hydrotherapy, and isometric training. More information and a deeper dive into the research supporting each of the tools are highlighted in @sec-p1-add-resources.
+Lastly, given the difficulties associated with improving muscle activation in early phase ACL rehab, research in recent years has increasingly focused on the inclusion of supplementary strategies designed to allow for mechanical loading and neuromuscular activation without placing excess stress on the graft or PFJ. In the case where these supplementary strategies are robustly supported by research, and involve tools that are available to us at CSI Pacific, they may or may not be included as part of each individual rehabilitation. These include Phase 1 specific recommendations for the use of neuromuscular electrical stimulation (NMES), passive and/or active blood flow restriction (BFR) hydrotherapy, and isometric training. More information and a deeper dive into the research supporting each of the tools are highlighted in [Additional Resources](#sec-p1-add-resources).
 
 ### Re-Establishing Normal Gait
 
@@ -192,17 +192,43 @@ for (i in seq_len(nrow(tests))) {
 
 ## The Program
 
-Below you will find links to your training programs.
-
 [Phase 1: Program 1](https://www.teambuildr.com/)
 
-@fig-p1-schedule shows an example weekly schedule for this phase of the rehabilitation. Although it appears very time intensive, sessions 1, 4 and 5 can be done at home and on a flexible schedule.
+The program in TeamBuildr contains every exercise, set, rep and video. This section explains what each part of the program is for, when it starts or progresses, and what to do when the knee reacts. @fig-p1-schedule shows an example weekly schedule for this phase. The schedule indicates up to five sessions per day, which underscores the importance of performing mobility and activation exercises several times per day. Although the program can be time consuming at this phase, many of these sessions can be performed at home and on a flexible schedule. Committing to the process now will pay off immensely as the rehab progresses.
 
 ![Example weekly schedule for Phase 1 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase1_weekly_sched.png){#fig-p1-schedule .lightbox}
 
-When considering changes or further individualization of the program, and to see how these exercises compare to other phases of the rehab, please see the **Exercise Phase Chart** in the book resources. All exercise programming should be done by a CSI Pacific S&C Coach or a physiotherapist.
+Each component of the program plays an important role in recovering from surgery:
 
-These programs have been designed by S&C coaches with many years of experience leading ACL rehabilitations. The programs are also evidence-informed and represent the product of study, translation, and implementation to bridge the gap between research and practice.
+- **Mobility** (daily): restores full knee extension first, then flexion. Getting the knee straight is the top priority of this phase.
+- **Activation** (daily, often several times per day): restores voluntary quadriceps control in the presence of arthrogenic muscle inhibition, working toward a straight leg raise with no extensor lag. Activation also carries the progressive loading of this phase: isolated closed and open kinetic chain exercises at low loads (10–20RM), progressed by working closer to technical failure, along with plantar flexor and non-weight-bearing hip exercises.
+- **Non-ACLR**: upper body, core and contralateral limb strength.
+- **ESD**: non-weight-bearing cardiovascular conditioning.
+- **Pool**: accelerates the recovery of gait and other movement patterns. See [Aquatic Therapy](#aquatic-therapy).
+- **BFR**: may help to maintain strength and muscle mass with minimal load on the knee. See [Additional Resources](#sec-p1-add-resources).
+
+### When to start and progress
+
+::: ak-table
+| Component | When to Begin | When to Progress |
+|--------------|--------------------------|--------------------------------|
+| Mobility | Immediately after surgery | Range of motion improves without increasing swelling |
+| Activation | Immediately after surgery | Previous session caused no increase in pain or swelling. OKC leg extensions are added once all Phase 1 criteria are met |
+| Non-ACLR and ESD | Phase 1 criteria are progressing to the satisfaction of the lead practitioner | Must not compromise recovery from surgery |
+| Pool | Wounds healed, stitches removed and scars free of inflammation (typically 2–3 weeks post-ACLR) | Previous session caused no increase in pain or swelling. See [Aquatic Therapy](#aquatic-therapy) |
+| BFR | At the physiotherapist's discretion, from as early as 2 days post-ACLR [@takarada2000; @iversen2016] | Previous session caused no increase in pain or swelling. See [Blood Flow Restriction](#p1-bfr) |
+| NMES | Within the first week post-ACLR @li2025, once the fundamentals of Phase 1 are being met | Previous session caused no increase in pain or swelling. See [NMES](#neuromuscular-electrical-stimulation) |
+:::
+
+### When the knee reacts
+
+General guidelines for adjusting training when the knee shows reactive pain or swelling can be found in [Monitoring the Knee](knee-monitoring.qmd). In Phase 1, adjustments are made by holding or reducing the load within Activation, BFR and Pool. Basic quadriceps activation (quad sets and straight leg raises) and Mobility should continue daily, as they help settle the knee.
+
+### Individualizing the program
+
+Mobility and Activation are the foundation of this phase and must be performed multiple times per day as prescribed. The exercises selected within Mobility and Activation are evidence-informed and represent the product of study, translation, and implementation to bridge the gap between research and practice. Although many different philosophies exist, Phase 1 exercise selection is generally similar across many high-level ACL protocols. It is expected that athletes will progress at different rates and the program will require adaptation, however major changes to the program should be evidence-informed and should only be implemented by a CSI Pacific S&C coach or physiotherapist. Non-ACLR and ESD can be adapted to the athlete, the equipment available to them, and their sport. Supplementary tools such as BFR and NMES may be added where appropriate, and are covered in [Additional Resources](#sec-p1-add-resources).
+
+<!--# These programs have been designed by S&C coaches with many years of experience leading ACL rehabilitations. The programs are also evidence-informed and represent the product of study, translation, and implementation to bridge the gap between research and practice.  -->
 
 ```{=html}
 <div class="break-logo">
@@ -216,7 +242,7 @@ These programs have been designed by S&C coaches with many years of experience l
 
 Successful ACL rehab, particularly when the aim is to return to high-performance sport, requires physical preparation beyond just the site of the injury. Maintenance or restoration of total body neuromuscular function, cardiovascular fitness, and sport-specific movement quality will be of high importance when the time comes for a return to sport and performance. However, a crucial aspect of early-stage fitness development is acknowledging that this is not the main priority and that it must not compromise recovery from surgery @buckthorpe2024 . Therefore, during Phase 1, the CSI Pacific ACL protocol will gradually and carefully introduce training that focuses on the rest of the body other than the site of injury, and only if all Phase 1 criteria are progressing to the satisfaction of the lead practitioner. Training elements to potentially introduce at this phase include: non-weight bearing cardiovascular conditioning, upper body/core exercises, and contralateral limb strengthening.
 
-### Aquatic Therapy
+### Aquatic Therapy {#aquatic-therapy}
 
 Aquatic therapy is a useful tool throughout ACL rehab but provides some specific advantages during early-phase rehabilitation. In many cases, the athlete will be safe to enter the water once the wounds from surgery have sufficiently healed, any stitches have been removed, and scars are free from signs of inflammation @buckthorpe2019. The expected timeline for entering the water is 2-3 weeks post-ACLR, but this will vary for every individual. Given this expected timeline, aquatic therapy is likely to begin during late Phase 1 or early Phase 2 intervention, and the benefits and recommendations discussed here will focus on this time period.
 
@@ -224,7 +250,7 @@ The primary benefit at this stage is the opportunity to accelerate the recovery 
 
 Aquatic therapy may have some additional benefits at this stage of rehab including reduced swelling due to hydrostatic pressure forcing fluid out of the joint and supporting optimized venous return and lymphatic drainage @buckthorpe2019. Other benefits such as maintenance/development of cardiovascular fitness and re-introduction of plyometrics will be covered in later chapters.
 
-### Neuromuscular Electrical Stimulation
+### Neuromuscular Electrical Stimulation {#neuromuscular-electrical-stimulation}
 
 The inclusion of NMES in addition to foundational exercise interventions may help to improve quadriceps strength in early-stage ACL Rehab @kotsifaki2023. The use of NMES in the early days and weeks following surgery is of interest to researchers and practitioners because this is the period of time where AMI is likely to be highest. NMES works by directly activating the motor axon and thus directly recruiting the inhibited motor neurons @li2025. In this way, NMES is thought capable of overcoming the expected deficits in voluntary muscle activation post-ACLR.
 
@@ -232,7 +258,7 @@ A recent systematic review/meta analysis included eleven studies with NMES start
 
 As in the Pre-op Phase, although the research tends to support the inclusion of NMES in Phase 1 rehabilitation, we must examine its inclusion from a practical perspective. If NMES is available, it may be included in any ACL rehab, but at this time it is not considered an absolutely essential intervention, and it should only be used as an addition when the fundamentals of Phase 1 rehab are being adhered to sufficiently.
 
-### Blood Flow Restriction
+### Blood Flow Restriction {#p1-bfr}
 
 BFR shows some promise as a tool for maintaining muscle mass and improving patient-reported outcomes following ACL reconstruction, but the research is not unanimous about its use during early stage ACL rehabilitation @charles2020. Surprisingly, there appear to be very few randomized control trials that have specifically examined the use of BFR during ACL rehab, however a quick search revealed *five* different systematic reviews on the topic [@lipker2019; @charles2020; @lu2020; @gopinatth2025; @ruoyi2025]. <!-- TODO: link to bfr-resources.qmd once the BFR resource page is finished and added to the sidebar -->
 
