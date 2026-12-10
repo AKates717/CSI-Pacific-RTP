@@ -138,6 +138,10 @@ ui <- page_navbar(
           div(class = "wellness-field",
               radioButtons("knee_soreness", "Knee Soreness", choices = 0:10, selected = character(0), inline = TRUE)
           ),
+          div(class = "wellness-field",
+              numericInput("knee_circumference", "Knee Circumference (cm)",
+                           value = NA, min = 20, max = 80, step = 0.5)
+          ),
           div(style = "margin-top:6px; text-align:center;",
               actionButton("submit", "Submit"))
         )

@@ -4,13 +4,13 @@ bibliography: references.bib
 csl: sports-medicine.csl
 ---
 
-Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific guidance can be found within each phase (i.e. the Return to Run guidelines).
+Paying close attention to how the knee responds to training is critical for guiding progression throughout a rehab. It is not unusual for reactive pain or swelling to occur, and it can be difficult to know exactly what the instigating factor was, or how to proceed. The CSI Pacific ACL Guide aims to take some of the guesswork out of deciding what to do when pain and swelling inevitably occur. The guidelines on this page apply generally throughout each phase of the rehab, while more specific guidance can be found within each phase (e.g. the Return to Run guidelines).
 
 ## Daily monitoring
 
-In order to have the best understanding about how the knee is responding to training, daily monitoring must be performed consistently. This means using a consistent set of tools, completed at the same time each day, an implemented by the same individual. The primary daily monitoring tools used in this protocol are the wellness questionnaire, knee circumference measurement, and the stroke test for swelling. The athlete should get used to filling out the questionnaire and measuring knee circumference on their own. They also may become comfortable performing the stroke test, although in many cases this should be performed and recorded by the lead practitioner.
+In order to have the best understanding about how the knee is responding to training, daily monitoring must be performed consistently. This means using a consistent set of tools, completed at the same time each day, and implemented by the same individual. The primary daily monitoring tools used in this protocol are the wellness questionnaire, knee circumference measurement, and the stroke test for swelling. The athlete should get used to filling out the questionnaire and measuring knee circumference on their own. They also may become comfortable performing the stroke test, although in many cases this should be performed and recorded by the lead practitioner.
 
-The daily timing of implementation deserves special mention, as this must remain consistent each day in order to make comparisons accurate, and to enable better decision making when alterations to training are necessary. Typically, the best time to perform the daily monitoring tasks is either first thing in the morning, or immediately before the primary gym session. The values obtained each day can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session.Each of the tests are described in more detail below.
+The daily timing of implementation deserves special mention, as this must remain consistent each day in order to make comparisons accurate, and to enable better decision making when alterations to training are necessary. Typically, the best time to perform the daily monitoring tasks is either first thing in the morning, or immediately before the primary gym session. The values obtained each day can be compared to previous scores, allowing adjustments to be made prior to training, and can also serve as a baseline to know if reactive pain or swelling is occurring in the current session. Each of the tests are described in more detail below.
 
 ### Pain
 
@@ -18,7 +18,7 @@ Within the daily wellness questionnaire, the athlete rates knee pain from 0 (no 
 
 ::: ak-table
 | Colour | Meaning |
-|---------------------|---------------------------------------------------|
+|-----------------------|------------------------------------------------|
 | [Light grey]{.flag .flag-baseline} | Not enough recent entries to set a baseline yet (fewer than 5 in the last 28 days) |
 | [Dark grey]{.flag .flag-normal} | Within the athlete's normal range |
 | [Green]{.flag .flag-decrease} | More than 1 SD below the athlete's recent average |
@@ -26,19 +26,19 @@ Within the daily wellness questionnaire, the athlete rates knee pain from 0 (no 
 | [Red]{.flag .flag-red} | More than 2 SD above the recent average, or 5/10 or higher |
 :::
 
-The baseline is the average of the athlete's 7 most recent entries, so a score on any given day is compared against recent data, and the baseline will evolve as the knee recovers. This individualized approach comes from athlete monitoring research, where daily scores are routinely compared with each athlete's own baseline using standard-deviation thresholds [@thornton2019; @sands2017]. To our knowledge, this approach has not been tested specifically in ACL rehabilitation, so fixed limits from the ACL literature have also been included. Knee pain of 0–2 is never flagged, in line with the 0–2 range recommended for progressing rehabilitation. A rise of 1 point is treated as a sign of joint overload, and 5/10 or higher is always red, as it exceeds the 4/10 maximum suggested during rehabilitation sessions @buckthorpe2024. A single amber day is intended as a flag for the athlete and rehab team to be aware of, and not as a reason to alter training.
+The baseline is the average of the athlete's 7 most recent entries, so a score on any given day is compared against recent data, and the baseline will evolve as the knee recovers. This individualized approach comes from athlete monitoring research, where daily scores are routinely compared with each athlete's own baseline using standard-deviation thresholds [@thornton2019; @sands2017]. To our knowledge, this approach has not been tested specifically in ACL rehabilitation, so fixed limits from the ACL literature have also been included. Knee pain of 0–2 is never flagged, in line with the 0–2 range recommended for progressing rehabilitation. A rise of 1 point is treated as a sign of joint overload, and 5/10 or higher is always red, as it exceeds the 4/10 maximum suggested during rehabilitation sessions @buckthorpe2024. A single amber day is intended as a flag for the athlete and rehab team to be aware of. This flag on its own should not be a reason to stop training, but rather an indicator to consider if any alterations to training are required.
 
 ### Swelling
 
 #### Knee circumference
 
-Sitting with the knee fully straight, use a flexible measuring tape to measure the circumference of the knee 1 cm above the top of the kneecap. A general rule is to use the width of your index finger to measure 1 cm above the knee cap. This will ensure that the same spot is measured consistently, without the need to mark the spot with a pen each day. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress @jakobsen2010.
+Sitting with the knee fully straight, use a flexible measuring tape to measure the circumference of the knee 1 cm above the top of the kneecap. A simple way to find the same spot each day is to place the measuring tape one pinky finger-width above the top of the kneecap. This will be roughly 1cm, though the exact distance matters less than measuring at the same spot every time, and removes the need to mark the spot with a pen. A change of more than 1 cm can be regarded as a clinically meaningful sign of joint stress @jakobsen2010.
 
-#### Stroke Test
+#### Stroke test
 
-Assess swelling with the stroke test, a reliable clinical measure of knee effusion @sturgill2009. Since this test is a criteria for progression in early phases of the rehab, it is recommended that the test is performed and recorded by the lead practitioner. The athlete may also benefit from learning how to perform this test so it can be used alongside knee circumference for daily monitoring of swelling.
+Assess swelling with the stroke test, a reliable clinical measure of knee effusion @sturgill2009. Since this test is a criterion for progression in early phases of the rehab, it is recommended that the test is performed and recorded by the lead practitioner. The athlete may also benefit from learning how to perform this test so it can be used alongside knee circumference for daily monitoring of swelling.
 
-{{< video <iframe width="768" height="432" src="https://www.youtube.com/embed/ySpqA-K5kjo" title="Brush / Stroke / Bulge / Swipe Test⎟Knee Swelling" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>>}}
+{{< video https://www.youtube.com/embed/ySpqA-K5kjo title="Stroke test for knee swelling" >}}
 
 ::: ak-table
 | Grade | Result                                                         |
@@ -56,41 +56,38 @@ Assess swelling with the stroke test, a reliable clinical measure of knee effusi
 </div>
 ```
 
-## How to Respond
+## How to respond
 
-### Before the Session
+### Before the session {#before-the-session}
 
 Compare today's daily monitoring with the athlete's recent values before training starts. Only progress when the previous session caused no increase in pain or swelling [@adams2012; @udpt2021; @buckthorpe2024].
 
 ::: ak-table
-| Today's check | Action |
+| Daily Monitoring Outcome | Action |
 |----------------------------------------|--------------------------------|
+| Pain [Light grey]{.flag .flag-baseline} (no baseline yet) | Use the fixed limits: 0–2 train as programmed, 3–4 limit progression and novel stimuli, 5 or more follow the [Red]{.flag .flag-red} action. |
 | Pain [Dark grey]{.flag .flag-normal} or [Green]{.flag .flag-decrease}, and swelling unchanged | Train as programmed. Free to progress. |
 | Pain [Amber]{.flag .flag-amber}, circumference up more than 1 cm, stroke test up a grade, or swelling of 2+ | Train at the current level and monitor closely during the session. Limit progression and novel stimuli. |
 | Pain [Red]{.flag .flag-red} | Do not progress training today. Reduce load or drop back a level. Speak with the lead practitioner to determine if further intervention is needed. |
 :::
 
-```{=html}
-<div class="break-logo">
-  <img src="images/csi-logo-medal-only.png" alt="">
-</div>
-```
+### During the session
 
-### During the Session
-
-Track how the knee responds during training by comparing the athlete's pain with what they reported prior to training. Pain can also be judged against fixed limits, as seen in the table below. Pain here means pain within the knee joint, not normal muscle soreness. Pain at the scar or graft harvest site is common and may be tolerated up to 4/10 @buckthorpe2024.
+Track how the knee responds during training by comparing the athlete's knee pain with their score from today's wellness questionnaire, and with the fixed limits in the table below. To be clear, pain in this context means pain within the knee joint, not normal muscle soreness. Pain at the scar or graft harvest site is common and may be tolerated up to 4/10 @buckthorpe2024.
 
 ::: ak-table
 | Knee pain during the session | Action |
-|----------------------|--------------------------------------------------|
-| 0–2 | Continue as planned |
-| 3–4 | Continue, but hold the current load/intensity for remainder of session |
-| ≥ 5 | Modify or discontinue the exercise. |
+|-----------------------------------|-------------------------------------|
+| 0–2, or no higher than today's wellness score | Continue as planned |
+| 3–4, and 1 point higher than today's wellness score | Continue, but hold the current load/intensity for the rest of the session |
+| 5 or more, or 2 or more points higher than today's wellness score | Modify or discontinue the exercise |
 :::
 
-These limits follow the pain-monitoring model, which allows moderate pain during exercise as long as it settles by the following morning [@silbernagel2007; @buckthorpe2024]. An [Amber]{.flag .flag-amber} or [Red]{.flag .flag-red} pain score the following day indicates the session may have been more than the knee could tolerate (see *Before the session*). When ACLR-limb loading is reduced, Mobility and Activation sessions, along with recovery modalities, should still continue daily, as they help settle the knee.
+Pain of 0–2 is always acceptable. Otherwise, when the fixed limit and the rise point to different rows, follow the more cautious one. The wellness score reflects pain at rest, so a small rise once the knee is loaded is expected. A rise of 1 point is around the smallest change in pain people notice, while 2 points is generally considered a clearly meaningful change @olsen2017.
 
-## When it doesn't settle
+These limits follow the pain-monitoring model, which allows moderate pain during exercise as long as it settles by the following morning [@silbernagel2007; @buckthorpe2024]. An [Amber]{.flag .flag-amber} or [Red]{.flag .flag-red} pain score the following day indicates the session may have been more than the knee could tolerate (see [Before the session](#before-the-session)). When ACLR-limb loading is reduced, Mobility and Activation sessions, along with recovery modalities, should still continue daily, as they help settle the knee.
+
+### When the knee doesn't settle
 
 When pain or swelling stays elevated across several days, look for the cause before adjusting the program. Common causes are training load in the gym or clinic, activities outside of rehab, and recovery strategies not being followed. Open communication between the athlete and the practitioner is the quickest way to diagnose the problem.
 

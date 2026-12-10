@@ -44,6 +44,16 @@ function(input, output, session) {
     if (is.null(input$stress) || input$stress == "") missing_fields <- c(missing_fields, "Stress")
     if (is.null(input$knee_soreness) || input$knee_soreness == "") missing_fields <- c(missing_fields, "Knee Soreness")
     
+    circ <- input$knee_circumference
+    if (!is.null(circ) && !is.na(circ) && (circ < 20 || circ > 80)) {
+      toastr_warning(
+        title = "Check knee circumference",
+        message = "Knee circumference should be in cm (usually between 30 and 60).",
+        position = "bottom-right", progressBar = TRUE, timeOut = 3000, closeButton = TRUE
+      )
+      return(NULL)
+    }
+    
     if (length(missing_fields) > 0) {
       toastr_warning(
         title = "Missing fields",
@@ -79,6 +89,7 @@ function(input, output, session) {
       muscle_soreness = as.integer(input$muscle_soreness),
       stress          = as.integer(input$stress),
       knee_soreness   = as.integer(input$knee_soreness),
+      knee_circumference = as.numeric(input$knee_circumference),
       stringsAsFactors = FALSE
     )
     

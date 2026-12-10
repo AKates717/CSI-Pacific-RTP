@@ -83,130 +83,15 @@ gt(progress_overall) |>
 ```{r}
 #| label: daily_monitoring
 
-
 cat("title=", "Daily Monitoring - ", format(Sys.Date(), "%b %d, %Y"))
 
 htmltools::tags$div(class = "ak-card-mark")
 
-# Read all daily monitoring data
-# daily_mon_raw <- read_xlsx("athlete/outcome_data.xlsx", sheet = "daily") %>%
-#   clean_names()
-
+# Most recent entry date (used by plot_sleep() in the wellness tabs)
 daily_mon_most_recent <- lubridate::as_date(max(daily_mon_raw$date))
 
-daily_mon_past <- daily_mon_raw %>%
-  filter(date > daily_mon_most_recent-28 & date < daily_mon_most_recent)
+plot_daily_snapshot()
 
-#Descriptive stats for all past results
-wellness_summary <- daily_mon_past %>%
-  summarise(across(
-    where(is.numeric),
-    list(
-      mean = ~ mean(.x, na.rm = TRUE),
-      sd   = ~ sd(.x, na.rm = TRUE),
-      cv   = ~ ifelse(mean(.x, na.rm = TRUE) == 0, NA_real_,
-                      sd(.x, na.rm = TRUE) / mean(.x, na.rm = TRUE))
-    ),
-    .names = "{.col}__{.fn}"
-  )) %>%
-  pivot_longer(everything(), names_to = c("variable", "stat"), names_sep = "__") %>%
-  pivot_wider(names_from = stat, values_from = value)
-
-wellness_summary <- wellness_summary %>%
-  mutate(upper = mean + (mean * cv),
-         lower = mean - (mean * cv))
-
-
-today <- daily_mon_raw %>%
-  filter(as.Date(date) == lubridate::today(tzone = "America/Vancouver")) %>%
-  select(-timestamp) %>%
-  pivot_longer(-date, names_to = "variable", values_to = "value")
-
-today2 <- left_join(today, wellness_summary, by = "variable")
-
-today_wellness <- wellness_today()
-
-today_sleep <- today2 %>%
-  filter(variable == "hours_of_sleep") %>%
-  mutate(var_label = pretty_var(variable)) %>%
-  mutate(Flag = case_when(
-    value < lower ~ "Decrease",
-    value > upper ~ "Increase",
-    TRUE ~ "Normal"
-  )) %>%
-  mutate(Colour = case_when(
-    Flag == "Normal" ~ "gray40",
-    Flag == "Decrease" ~ "#D55E00",
-    Flag == "Increase" ~ "#009E73"
-  ))
-
-
-
-#Two plots
-#1) The rows are outcome measures instead of athlete names
-#1a) Wellness
-p_well <- ggplot(today_wellness) +
-  geom_bar(aes(x = var_label, y = value, fill = Flag), stat = "identity", width = 0.5, fill = today_wellness$Colour) +
-  geom_errorbar(aes(x = var_label, ymin = lower, ymax = upper), linewidth = 1, width = 0.5) +
-  geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5) +
-  geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5), fontface = "bold", color = "white", size = 8) +
-  scale_y_continuous(
-    limits = c(0, 10),
-    breaks = seq(0, 10, 2),
-    expand = expansion(mult = c(0, 0.05)),
-    oob = scales::oob_squish
-  ) +
-  ak_plot_theme() +
-  theme(axis.title = element_blank(),
-        axis.text.y = element_text(size = 16, face = "bold", margin = margin(r = 6)),
-        axis.text.x = element_text(size = 14),
-        panel.grid.major.y = element_blank(),
-        legend.position = "none",
-        plot.title = element_text(face = "bold", vjust = 0, hjust = 0.5),
-        plot.subtitle = element_text(size = 9)) +
-  # labs(title = "Daily Monitoring",
-  #      subtitle = paste0(format(Sys.Date(), "%b %d, %Y"))) +
-  coord_flip()
-
-#1b) Sleep
-p_sleep <- ggplot(today_sleep) +
-  geom_bar(aes(x = var_label, y = value, fill = Flag), stat = "identity", width = 0.5, fill = today_sleep$Colour) +
-  geom_errorbar(aes(x = var_label, ymin = lower, ymax = upper), linewidth = 1, width = 0.5) +
-  geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5) +
-  geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5), fontface = "bold", color = "white", size = 8) +
-  scale_y_continuous(
-    limits = c(0, 12),
-    breaks = 0:12,
-    expand = expansion(mult = c(0, 0.05)),
-    oob = scales::oob_squish
-  ) +
-  ak_plot_theme() +
-  theme(axis.title = element_blank(),
-        axis.text.y = element_text(size = 16, face = "bold", margin = margin(r = 6)),
-        axis.text.x = element_text(size = 14),
-        panel.grid.major.y = element_blank(),
-        legend.position = "none",
-        plot.title = element_text(face = "bold", vjust = 0, hjust = 0.5, size = 26),
-        plot.subtitle = element_text(size = 9)) +
-  #labs(title = paste0(format(Sys.Date(), "%b %d, %Y"))) +
-  coord_flip()
-
-# p_sleep/p_well +
-#   plot_layout(heights = c(1,4))
-
-has_today <- nrow(today2) > 0 && any(is.finite(today2$value))
-
-if (!has_today) {
-  # Show a simple message instead of the plots
-  htmltools::div(
-  style = "display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:220px;",
-  class = "ak-no-data",
-  paste("No Data Yet for", format(Sys.Date(), "%b %d, %Y"))
-)
-} else {
-  # Show the two-panel plot as usual
-  p_sleep / p_well + plot_layout(heights = c(1, 4))
-}
 ```
 
 ### Row - Phase Criteria Summary {height="60%"}
@@ -307,7 +192,7 @@ htmltools::div(
     title = htmltools::tags$span(style = "font-weight:700; font-size:1.2rem;", "Wellness"),
     footer = htmltools::tags$div(
       style = "margin-top:-0.3rem; padding:0.35rem 0.75rem; font-size:0.75rem; color:#666; border-top:1px solid #dee2e6; background    :#fff; box-sizing:border-box; width:100%;",
-  "*Past 28 Days"
+      "*Past 28 Days"
     ),
     nav_panel(
       "Sleep",
@@ -328,6 +213,10 @@ htmltools::div(
     nav_panel(
       "Pain",
       plot_wellness("knee_soreness")
+    ),
+    nav_panel(
+      "Swelling",
+      plot_circumference()
     )
   )
 )

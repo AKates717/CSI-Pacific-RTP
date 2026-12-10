@@ -694,6 +694,10 @@ barplot_one_var <- function(data, outcome, unit){
 #   safe_max: scores at or below this are never flagged
 #   min_rise: amber also requires a rise of at least this many points
 #   abs_red:  scores at or above this are always red
+# Optional fixed-change mode (used for knee circumference, per Jakobsen 2010):
+#   amber_rise: amber when the value is more than this many units above
+#               baseline (replaces the SD rules); green when more than this below
+#   red_rise:   red when the value is more than this many units above baseline
 wellness_flags <- function(dates, values,
                            window   = 7,   # entries used for the baseline
                            max_days = 28,  # how far back to look for them
@@ -701,7 +705,9 @@ wellness_flags <- function(dates, values,
                            sd_floor = 1,   # stops tiny SDs from over-flagging
                            safe_max = NA,
                            min_rise = NA,
-                           abs_red  = NA) {
+                           abs_red  = NA,
+                           amber_rise = NA,
+                           red_rise   = NA) {
   dates <- as.Date(dates)
   n_obs <- length(values)
   base_mean <- rep(NA_real_, n_obs)
@@ -718,9 +724,17 @@ wellness_flags <- function(dates, values,
     }
   }
   
-  z <- (values - base_mean) / base_sd
+  z    <- (values - base_mean) / base_sd
+  rise <- values - base_mean
   
-  flag <- dplyr::case_when(
+  flag <- if (!is.na(amber_rise)) dplyr::case_when(
+    is.na(values)                                  ~ NA_character_,
+    is.na(base_mean)                               ~ "Baseline",
+    !is.na(red_rise) & rise > red_rise             ~ "Red",
+    rise > amber_rise                              ~ "Amber",
+    rise < -amber_rise                             ~ "Decrease",
+    TRUE                                           ~ "Normal"
+  ) else dplyr::case_when(
     is.na(base_mean)                               ~ "Baseline",
     !is.na(abs_red) & values >= abs_red            ~ "Red",
     z < -1                                         ~ "Decrease",
@@ -736,11 +750,13 @@ wellness_flags <- function(dates, values,
     flag == "Amber"    ~ "#E69F00",   # amber
     flag == "Decrease" ~ "#009E73",   # green
     flag == "Baseline" ~ "gray70",    # not enough history yet
+    is.na(flag)        ~ NA_character_,
     TRUE               ~ "gray40"
   )
   
   data.frame(
     base_mean = base_mean,
+    base_sd   = base_sd,
     upper_1sd = base_mean + base_sd,
     upper_2sd = base_mean + 2 * base_sd,
     lower_1sd = base_mean - base_sd,
@@ -780,8 +796,132 @@ wellness_today <- function(day = lubridate::today(tzone = "America/Vancouver")) 
 }
 
 
+# Today's knee circumference flag for the snapshot plot ---------------------
+# Same rules as plot_circumference(): amber when more than 1 cm above the
+# recent baseline (Jakobsen et al. 2010), green when more than 1 cm below.
+# Returns zero rows if circumference wasn't measured on `day`.
+circumference_today <- function(day = lubridate::today(tzone = "America/Vancouver")) {
+  
+  hist <- daily_mon_raw %>%
+    arrange(date, timestamp) %>%
+    select(date, value = knee_circumference) %>%
+    filter(!is.na(value))
+  
+  if (nrow(hist) == 0) return(data.frame())
+  
+  bind_cols(hist, wellness_flags(hist$date, hist$value, min_n = 3, amber_rise = 1)) %>%
+    mutate(date = as.Date(date)) %>%
+    filter(date == as.Date(day)) %>%
+    slice_tail(n = 1) %>%
+    transmute(var_label = "Circumference", value,
+              mean = base_mean, lower = base_mean - 1, upper = base_mean + 1,
+              Flag = flag, Colour = colour)
+}
 
 
+# Daily monitoring snapshot ------------------------------------------------
+# Today's sleep, wellness and (if measured) knee circumference, stacked as
+# one patchwork plot. Used on the home page and the wellness dashboard.
+plot_daily_snapshot <- function(day = lubridate::today(tzone = "America/Vancouver")) {
+  
+  today <- daily_mon_raw %>%
+    filter(as.Date(date) == as.Date(day))
+  
+  has_today <- nrow(today) > 0 &&
+    any(is.finite(unlist(select(today, -date, -timestamp))))
+  
+  if (!has_today) {
+    return(htmltools::div(
+      style = "display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:220px;",
+      class = "ak-no-data",
+      paste("No Data Yet for", format(as.Date(day), "%b %d, %Y"))
+    ))
+  }
+  
+  # Shared look for all three panels
+  snapshot_theme <- theme(
+    axis.title = element_blank(),
+    axis.text.y = element_text(size = 16, face = "bold", margin = margin(r = 6)),
+    axis.text.x = element_text(size = 14),
+    panel.grid.major.y = element_blank(),
+    legend.position = "none"
+  )
+  
+  #1a) Wellness: individualised flags (see wellness_flags())
+  today_wellness <- wellness_today(day)
+  
+  p_well <- ggplot(today_wellness) +
+    geom_col(aes(x = var_label, y = value), width = 0.5, fill = today_wellness$Colour) +
+    geom_errorbar(aes(x = var_label, ymin = lower, ymax = upper), linewidth = 1, width = 0.5, na.rm = TRUE) +
+    geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5, na.rm = TRUE) +
+    geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5),
+              fontface = "bold", color = "white", size = 8) +
+    scale_y_continuous(limits = c(0, 10), breaks = seq(0, 10, 2),
+                       expand = expansion(mult = c(0, 0.05)), oob = scales::oob_squish) +
+    ak_plot_theme() +
+    snapshot_theme +
+    coord_flip()
+  
+  #1b) Sleep: compared with the previous 28 days (mean +/- 1 SD)
+  sleep_hist <- daily_mon_raw %>%
+    filter(as.Date(date) < as.Date(day), as.Date(date) >= as.Date(day) - 28) %>%
+    pull(hours_of_sleep)
+  sleep_mean <- mean(sleep_hist, na.rm = TRUE)
+  sleep_sd   <- sd(sleep_hist, na.rm = TRUE)
+  
+  today_sleep <- today %>%
+    slice_tail(n = 1) %>%
+    transmute(var_label = pretty_var("hours_of_sleep"),
+              value = hours_of_sleep,
+              mean  = sleep_mean,
+              lower = sleep_mean - sleep_sd,
+              upper = sleep_mean + sleep_sd) %>%
+    mutate(Colour = case_when(
+      value < lower ~ "#D55E00",   # less sleep than usual
+      value > upper ~ "#009E73",   # more sleep than usual
+      TRUE          ~ "gray40"
+    ))
+  
+  p_sleep <- ggplot(today_sleep) +
+    geom_col(aes(x = var_label, y = value), width = 0.5, fill = today_sleep$Colour) +
+    geom_errorbar(aes(x = var_label, ymin = lower, ymax = upper), linewidth = 1, width = 0.5, na.rm = TRUE) +
+    geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5, na.rm = TRUE) +
+    geom_text(aes(x = var_label, y = value, label = value), position = position_stack(vjust = .5),
+              fontface = "bold", color = "white", size = 8) +
+    scale_y_continuous(limits = c(0, 12), breaks = 0:12,
+                       expand = expansion(mult = c(0, 0.05)), oob = scales::oob_squish) +
+    ak_plot_theme() +
+    snapshot_theme +
+    coord_flip()
+  
+  #1c) Knee circumference (optional: only shown on days it was measured)
+  today_circ <- circumference_today(day)
+  
+  if (nrow(today_circ) == 0) {
+    return(p_sleep / p_well + plot_layout(heights = c(1, 4)))
+  }
+  
+  # Zoom to +/- 4 cm around the baseline so a 1 cm change is visible
+  centre   <- if (is.na(today_circ$mean)) today_circ$value else today_circ$mean
+  circ_lim <- c(floor(centre - 4), ceiling(centre + 4))
+  
+  p_circ <- ggplot(today_circ) +
+    geom_col(aes(x = var_label, y = value), width = 0.5, fill = today_circ$Colour) +
+    { if (!is.na(today_circ$mean)) list(
+      geom_errorbar(aes(x = var_label, ymin = lower, ymax = upper), linewidth = 1, width = 0.5),
+      geom_point(aes(x = var_label, y = mean), size = 2, shape = 23, fill = "#0072B2", stroke = 1.5)) } +
+    geom_text(aes(x = var_label, y = (circ_lim[1] + value) / 2, label = paste0(value, " cm")),
+              fontface = "bold", color = "white", size = 8) +
+    ak_plot_theme() +
+    snapshot_theme +
+    theme(axis.text.x = element_blank(),
+          panel.grid.major.x = element_blank(),
+          panel.grid.minor.x = element_blank(),
+          panel.grid.minor.y = element_blank()) +
+    coord_flip(ylim = circ_lim)
+  
+  p_sleep / p_well / p_circ + plot_layout(heights = c(1, 4, 1))
+}
 
 
 #Wellness Plots
@@ -846,6 +986,74 @@ plot_wellness <- function(outcome, days = 28, show_dates = FALSE) {
   # Tooltips on the bars only: skip the band, diamond and number labels
   p_ly$x$data <- lapply(p_ly$x$data, function(tr) {
     if (!identical(tr$type, "bar")) tr$hoverinfo <- "skip"
+    tr
+  })
+  
+  p_ly
+}
+
+
+plot_circumference <- function(days = 28, show_dates = FALSE) {
+  
+  v1 <- daily_mon_raw %>%
+    arrange(date, timestamp) %>%
+    select(date, value = knee_circumference) %>%
+    filter(!is.na(value))
+  
+  if (nrow(v1) == 0) {
+    return(htmltools::div(class = "ak-no-data",
+                          style = "padding:2rem;text-align:center;",
+                          "No knee circumference measurements yet"))
+  }
+  
+  # Amber when more than 1 cm above the recent baseline (Jakobsen et al. 2010);
+  # green when more than 1 cm below. No red level for circumference.
+  flags <- wellness_flags(v1$date, v1$value, min_n = 3, amber_rise = 1)
+  
+  v1 <- bind_cols(v1, flags) %>%
+    mutate(date = as.Date(date),
+           tooltip = paste0("<b>", format(date, "%b %e, %Y"), "</b><br>Circumference: ",
+                            value, " cm"))
+  
+  if (is.finite(days)) {
+    v1 <- filter(v1, date > max(date) - days)
+  }
+  
+  # Baseline diamond with a +/- 1 cm band, on days that have a baseline
+  v_base <- filter(v1, !is.na(base_mean))
+  baseline_layers <- if (nrow(v_base) > 0) list(
+    geom_errorbar(data = v_base, aes(ymin = base_mean - 1, ymax = base_mean + 1),
+                  linewidth = 1, width = 0.5, colour = "gray60"),
+    geom_point(data = v_base, aes(y = base_mean), size = 2, shape = 23,
+               fill = "#0072B2", stroke = .5)
+  )
+  
+  x_axis <- if (show_dates) {
+    scale_x_date(breaks = "1 month", labels = scales::label_date("%b"))
+  } else {
+    theme(axis.text.x = element_blank())
+  }
+  
+  p_value <- ggplot(v1, aes(x = date, y = value)) +
+    geom_line(colour = "gray70", linewidth = 0.6) +
+    baseline_layers +
+    geom_point(aes(text = tooltip), colour = v1$colour, size = 3.5) +
+    scale_y_continuous(expand = expansion(add = 1.5)) +
+    ak_plot_theme() +
+    theme(axis.title.x = element_blank(),
+          axis.title.y = element_blank()) +
+    x_axis
+  
+  p_ly <- ggplotly(p_value, tooltip = "text") %>%
+    plotly::config(displayModeBar = FALSE) %>%
+    layout(margin = list(t = 10, b = 0, l = 0)) %>%
+    plotly_build()
+  
+  # Tooltips on the measurement points only (the last layer)
+  last <- length(p_ly$x$data)
+  p_ly$x$data <- lapply(seq_along(p_ly$x$data), function(k) {
+    tr <- p_ly$x$data[[k]]
+    if (k != last) tr$hoverinfo <- "skip"
     tr
   })
   
