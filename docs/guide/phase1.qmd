@@ -119,6 +119,18 @@ The importance of re-establishing movement patterns such as walking has been est
 
 Targeted movement retraining exercises are built directly into all CSI Pacific ACL Rehab programs. Many protocols use "normal gait" as an exit criteria for early rehabilitation, however given the difficulty of assessing and quantifying "normal" for each individual, we have decided to make this a key focus of the protocol, but not an objective criteria for progression. Targeted movement interventions found in the ACL Rehab Programs are based on motor learning principles, specifically applied to movement re-training post-ACLR @gokeler2019. During phase 1 you can expect exercises focusing on dynamic control and stability, especially at the knee and hip joints. The protocol will also make use of aquatic therapy (if available to the patient) to introduce functional tasks in a de-loaded environment [@buckthorpe2019].
 
+#### Leaving the crutches
+
+Deciding when the athlete is ready to walk without crutches is one of the key decisions in Phase 1. Before leaving the crutches, the athlete should @buckthorpe2024:
+
+- walk with a gait pattern that is close to normal (ideally checked with video of walking on a treadmill)
+- achieve full active knee extension
+- have swelling under control
+- show no signs of joint overload: knee circumference up more than 1 cm, or knee pain up 1 point (see [Monitoring the Knee](knee-monitoring.qmd))
+- perform a straight leg raise with no quadriceps lag
+
+Some additional procedures, such as a lateral meniscus repair, delay weight bearing (see [Graft and procedure considerations](#graft-and-procedure-considerations)). Use of a brace follows the surgeon's instructions.
+
 ```{=html}
 <div class="break-logo">
   <img src="images/csi-logo-medal-only.png" alt="">
@@ -226,18 +238,58 @@ General guidelines for adjusting training when the knee shows reactive pain or s
 
 ### Graft and procedure considerations
 
-The program template assumes a standard ACLR. The graft type and any additional procedures performed at the time of surgery change how parts of the program are loaded @buckthorpe2024. The surgeon's specific restrictions (e.g. weight bearing and range of motion limits) always take priority over this guide.
+The program template assumes a standard ACLR, however the graft type and any additional procedures performed at the time of surgery could significantly alter the programming. The table shown below is adapted from Buckthorpe et al. @buckthorpe2024. The surgeon's specific restrictions (e.g. weight bearing and range of motion limits) always take priority over this guide.
 
-::: ak-table
-| Graft or procedure | Programming considerations |
-|--------------------|----------------------------|
-| Hamstring tendon graft | Treat as an ACLR plus a severe hamstring strain. Specific knee flexor strengthening is typically delayed 6–8 weeks, but low-intensity isometric and concentric hamstring exercises at short to medium muscle lengths can begin in the early stage. Avoid strenuous tasks that load the donor site, such as removing shoes with the other foot or fast deep-water running. |
-| Patellar or quadriceps tendon graft | Expect larger quadriceps strength deficits than with a hamstring graft, making quadriceps loading an even greater priority. With a patellar tendon graft, manage anterior knee pain using the pain limits in [Monitoring the Knee](knee-monitoring.qmd) @udpt2021. |
-| Meniscus repair | Lateral repairs often require delayed weight bearing and caution with movements involving tibial rotation. Medial repairs usually tolerate weight bearing in full extension. Either may come with range of motion limits that affect Mobility and Pool. |
-| Anterolateral procedure (e.g. lateral extra-articular tenodesis) | Adds pain and may make full extension harder to recover, so Mobility may progress more slowly. |
-| MCL or posterolateral corner surgery | Early weight bearing is usually restricted. After MCL surgery, early mobilisation is encouraged to avoid stiffness. After posterolateral corner surgery, avoid posterior tibial translation and external rotation during passive range of motion work. |
-| Cartilage procedure | Weight bearing and range of motion limits depend on the procedure and the location of the lesion. Plan loading progressions with extra caution. |
-:::
+```{r}
+#| results: asis
+#| echo: false
+
+# Graft and procedure considerations for this athlete
+considerations <- get_graft_considerations()
+athlete_keys   <- c(graft_type, additional_procedures)
+athlete_keys   <- athlete_keys[!is.na(athlete_keys) & athlete_keys != ""]
+
+md_table <- function(df) {
+  c("::: ak-table",
+    "",
+    "| Graft or procedure | Programming considerations |",
+    "|--------------------|----------------------------|",
+    paste0("| ", df$label, " | ", df$considerations, " |"),
+    "",
+    ":::")
+}
+
+# Match ignoring capitalisation, in the order entered in the intake form
+mine <- considerations %>%
+  filter(tolower(key) %in% tolower(athlete_keys)) %>%
+  arrange(match(tolower(key), tolower(athlete_keys)))
+
+unknown <- athlete_keys[!tolower(athlete_keys) %in% tolower(considerations$key)]
+
+out <- if (nrow(mine) > 0) {
+  c(paste0("Based on the intake form, the following considerations apply to **",
+           athlete_name, "'s** surgery:"),
+    "",
+    md_table(mine))
+} else {
+  "No graft type or additional procedures have been recorded in the intake form yet."
+}
+
+if (length(unknown) > 0) {
+  out <- c(out, "",
+           paste0("*Not recognised in the intake form: ", paste(unknown, collapse = ", "),
+                  ". Check the spelling against the options in the intake form.*"))
+}
+
+out <- c(out, "",
+         '::: {.callout-note .ak-refs collapse="true" icon="false" title="All graft and procedure considerations"}',
+         "",
+         md_table(considerations),
+         "",
+         ":::")
+
+cat(out, sep = "\n")
+```
 
 ### Individualizing the program
 

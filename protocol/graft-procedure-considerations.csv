@@ -1,0 +1,10 @@
+key,type,label,considerations
+Hamstring,graft,Hamstring tendon graft,"Treat as an ACLR plus a severe hamstring strain. Specific knee flexor strengthening is typically delayed 6–8 weeks, but low-intensity isometric and concentric hamstring exercises at short to medium muscle lengths can begin in the early stage. Avoid strenuous tasks that load the donor site, such as removing shoes with the other foot or fast deep-water running."
+Patellar Tendon,graft,Patellar tendon graft,"Expect larger quadriceps strength deficits than with a hamstring graft, making quadriceps loading an even greater priority. Manage anterior knee pain at the donor site using the pain limits in [Monitoring the Knee](knee-monitoring.qmd) @udpt2021."
+Quadriceps Tendon,graft,Quadriceps tendon graft,"Expect larger quadriceps strength deficits than with a hamstring graft, making quadriceps loading an even greater priority."
+Lateral Meniscus Repair,procedure,Lateral meniscus repair,"Weight bearing is often delayed, and movements involving tibial rotation should be approached with caution. Range of motion limits may affect Mobility and Pool."
+Medial Meniscus Repair,procedure,Medial meniscus repair,"Usually tolerates weight bearing in full extension. Range of motion limits may apply, particularly after complex repairs, and may affect Mobility and Pool."
+Anterolateral Procedure,procedure,Anterolateral procedure (e.g. lateral extra-articular tenodesis),"Adds pain and may make full extension harder to recover, so Mobility may progress more slowly."
+MCL,procedure,MCL surgery,"Early weight bearing is usually restricted to protect against valgus loading. Early mobilisation is encouraged to avoid stiffness."
+Posterolateral Corner,procedure,Posterolateral corner surgery,"Early weight bearing is usually restricted to protect against varus loading. Avoid posterior tibial translation and external rotation during passive range of motion work."
+Cartilage,procedure,Cartilage procedure,"Weight bearing and range of motion limits depend on the procedure and the location of the lesion. Plan loading progressions with extra caution."

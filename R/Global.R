@@ -54,6 +54,11 @@ surgery_date <- ifelse(
   format(Rehab_Info$date_of_surgery, "%b %d, %Y")
 )
 
+#Graft type and any additional procedures (semicolon-separated in the intake form)
+graft_type <- Rehab_Info$type_of_surgery
+additional_procedures <- str_trim(unlist(str_split(Rehab_Info$additional_procedures, ";")))
+additional_procedures <- additional_procedures[!is.na(additional_procedures) & additional_procedures != ""]
+
 #Show the day number of the rehab, calculated as days since surgery
 rehab_day_num <- ifelse(
   is.na(Rehab_Info$date_of_surgery),

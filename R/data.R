@@ -36,3 +36,10 @@ get_tindeq <- function() {
 get_protocol_criteria <- function(sheet = "criteria_full") {
   readxl::read_xlsx(file.path(protocol_dir, "acl-protocol-criteria-2025.xlsx"), sheet = sheet)
 }
+
+# Graft and procedure programming considerations (the same for every athlete;
+# each chapter filters it to the athlete's graft and additional procedures)
+get_graft_considerations <- function() {
+  readr::read_csv(file.path(protocol_dir, "graft-procedure-considerations.csv"),
+                  show_col_types = FALSE)
+}
