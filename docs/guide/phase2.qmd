@@ -94,7 +94,27 @@ In addition to knee extensor and flexor strength, other muscle groups both proxi
 
 Now that the importance of developing/re-building lower limb muscle strength has been established, the research can inform HOW this will be accomplished. One model of mid-phase rehabilitation proposes two blocks which allow specific programming based on the functional status of the athlete @buckthorpe2020. The first block involves non-weight-bearing isolated exercises performed at lower intensities. This includes both OKC (e.g. leg extension) and CKC (e.g. leg press) exercises. The second block would involve an increased proportion of functional exercise (e.g. squats, lunges, hinges) with all exercises performed at higher intensities. Overall, the CSI Pacific Phase 2 rehab programs agree with these principles, however they are structured along a continuum as opposed to separate blocks. Strength training will progress from isolated to functional and from low load to high load. Prescriptions will likely start in the range of 2-4 sets of 8-12 repetitions with \< 80% 1RM. Prescribed loads will prioritize movement quality over intensity and will increase as the body begins to adapt to these movements with the goal of increasing metabolic stress to target muscular strength and hypertrophy. Later, volume will begin to decrease as the athlete becomes capable of lifting heavier loads. Eventually, throughout phases 2-4, while seeking to improve maximal force production during rehabilitation, programs should progressively work towards 3-5 sets of \<6 repetitions using loads of 80-100% 1RM, with rest intervals of 3-5 minutes and a frequency of 2-3 times per week @maestroni2020.
 
-The training program may include both low/no-load full ROM leg extension as well as ROM-restricted leg extension when the patient is able to lift heavier loads. Minimal ACL strain and reduced PFJ reaction forces have been observed during quadriceps contractions performed between 45-90º of knee flexion, and therefore this is the recommended ROM for loading to be introduced @escamilla2012. Early introduction of isometrics is recommended if tolerated well by the athlete, beginning with isometric leg extension performed at a fixed angle between 90-60º (5x45s, 1-2x per day). Full ROM (90-0º) against gravity/low loads can be performed once able to comfortably achieve 90º knee flexion. Restricted ROM loaded knee extensions may begin 4 weeks post ACLR (Tempo 3:03, 15-25RM loads).
+The introduction and progression of OKC exercises is an important consideration, as new research continues to support their inclusion after ACLR @noehren2020. Historically, OKC quadriceps exercises were avoided early in rehabilitation due to concerns that increased strain could damage the graft. However, a meta-analysis of randomized controlled trials found limited to moderate-quality evidence of no difference in anterior tibial laxity between OKC and CKC quadriceps exercises after ACLR @perriman2018. Although some research has associated early OKC use with increased knee laxity after hamstring graft reconstruction @heijne2007, research commencing OKC loading at 4 weeks within a restricted range (45–90º) did not increase laxity compared with a late start (12 weeks), and led to a faster recovery of quadriceps strength @fukuda2013 . Adding OKC to a CKC program has also been associated with athletes returning to their previous level of sport earlier @mikkelsen2000.
+
+Despite this, there is no consensus on exactly when OKC exercises should begin. Most studies have used time alone to decide, while others have used clinical criteria such as pain, effusion, knee flexion, gait and quadriceps activation @forelli2025. Current evidence-informed guidelines generally agree that loaded OKC leg extension can be introduced around the fourth week post-op, with isometric exercise beginning even earlier (i.e. within the first 2 weeks @shaw2005) if well tolerated [@kotsifaki2023a; @buckthorpe2019c; @buckthorpe2024]. In line with recent recommendations to combine clinical criteria with timing @forelli2025, leg extension loading in this protocol progresses in three steps, adapted from Buckthorpe @buckthorpe2024:
+
+::: ak-table
++-------------------------------------------------------------+------------------------------------------------------------+------------------------------------+
+| Leg Extension Exercise                                      | Criteria                                                   | Loading parameters                 |
++=============================================================+============================================================+====================================+
+| 1.  Isometric holds at a fixed angle between 90–60º         | Pain (0-2); stroke test \< 1; no lag on straight leg raise | 5 x 45 s holds; 1-2x per day       |
++-------------------------------------------------------------+------------------------------------------------------------+------------------------------------+
+| 2.  Light load, full ROM (90–0º)                            | Mobility ≥ 90° knee flexion                                | minimal loading, progress volume   |
+|                                                             |                                                            |                                    |
+|                                                             |                                                            | Tempo: 3 s CON / 3 s ECC           |
++-------------------------------------------------------------+------------------------------------------------------------+------------------------------------+
+| 3.  Increasing load, restricted ROM (45-90°) @escamilla2012 | All of the above criteria & 4 weeks post-ACLR              | 15-25RM loads, progressive loading |
+|                                                             |                                                            |                                    |
+|                                                             |                                                            | Tempo: 3 s CON / 3 s ECC           |
++-------------------------------------------------------------+------------------------------------------------------------+------------------------------------+
+:::
+
+This progression allows targeted quadriceps strengthening without compromising knee stability @kotsifaki2023a. Minimal ACL strain and reduced PFJ reaction forces have been observed during quadriceps contractions performed between 45-90º of knee flexion, and therefore this is the recommended ROM for loading to be introduced @escamilla2012.
 
 ### Neuromuscular Control and Movement Quality
 
@@ -187,9 +207,9 @@ Below you will find links to your training programs.
 
 [Phase 2: Program 1](https://www.teambuildr.com/)
 
-@fig-1 shows an example weekly schedule for this phase of the rehabilitation. The schedule is built around 3x per week targeted strength sessions with 48 hours of recovery between sessions. Non-ACLR workouts on Tuesday and Thursday target strength and neuromuscular control in the rest of the body (e.g. contralateral limb, upper body, core) and are accompanied by targeted BFR work for the affected limb. Twice weekly pool sessions are key at this stage for improving movement patterns in a de-loaded environment. Cardiovascular fitness is trained twice per week, a volume and frequency sufficient to develop and maintain these qualities while prioritizing the primary targets of Phase 2 rehab (e.g. quadriceps strength).
+@fig-p2-schedule shows an example weekly schedule for this phase of the rehabilitation. The schedule is built around 3x per week targeted strength sessions with 48 hours of recovery between sessions. Non-ACLR workouts on Tuesday and Thursday target strength and neuromuscular control in the rest of the body (e.g. contralateral limb, upper body, core) and are accompanied by targeted BFR work for the affected limb. Twice weekly pool sessions are key at this stage for improving movement patterns in a de-loaded environment. Cardiovascular fitness is trained twice per week, a volume and frequency sufficient to develop and maintain these qualities while prioritizing the primary targets of Phase 2 rehab (e.g. quadriceps strength).
 
-![Example weekly schedule for Phase 1 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase2_weekly_sched.png){#fig-1 .lightbox fig-align="left"}
+![Example weekly schedule for Phase 2 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase2_weekly_sched.png){#fig-p2-schedule .lightbox fig-align="left"}
 
 Here are some descriptions of what you can expect throughout these programs
 
@@ -229,12 +249,17 @@ With all that said, it is important to distinguish between must-haves and nice-t
 
 ### Blood Flow Restriction
 
-BFR may continue to be a useful tool for building muscular strength and hypertrophy during the transition from Phase 1 to 2.
+BFR may continue to be a useful tool for building muscular strength and hypertrophy during the transition from Phase 1 to Phase 2, particularly while the knee is not yet ready for heavier loads. Similar to the research summarized in the [Phase 1 BFR section](phase1.qmd#p1-bfr), studies aligned with the functional and time-based milestones of Phase 2 support the safe implementation of BFR, with mixed findings on effectiveness.
 
-Another more recent study did not report how early BFR began after surgery, but did use the following criteria to begin BFR: able to stand on one leg unsupported for \>5s, knee ROM between 0-90º, able to perform SLR with sufficient quadriceps activation @barzyk2026 . Patients performed the traditional 30-15-15-15 reps of leg press
+In a recent randomized controlled trial, patients with a hamstring graft began BFR training four weeks post-ACLR, once they could stand on one leg unsupported for \> 5 s, had knee ROM between 0–90º, and could perform a straight leg raise with sufficient quadriceps activation @barzyk2026. Alongside standard rehabilitation, patients performed bilateral leg press (30-15-15-15 repetitions) at 20–30% of estimated 1RM, twice per week for four weeks. Both the BFR and non-BFR groups improved in pain, strength, range of motion and knee function, but there were no differences between groups. The authors suggest the low loads and bilateral exercise may have provided an insufficient training stimulus. In contrast, when BFR training at 30% 1RM was compared with heavier training (70% 1RM) without BFR, patients with a hamstring graft who trained with BFR showed greater gains in quadriceps and hamstring strength and knee function over 12 weeks @demelo2022. Together, these findings suggest BFR may be most valuable when the knee is not yet ready to tolerate heavier loads. When BFR is used in Phase 2, it should complement, not replace, progressive strength training, and unilateral exercise selection should be considered.
 
 ```{=html}
 <div class="break-logo">
   <img src="images/csi-logo-medal-only.png" alt="">
 </div>
 ```
+
+:::: {.callout-note .ak-refs collapse="true" title="References" icon="false"}
+::: {#refs}
+:::
+::::
