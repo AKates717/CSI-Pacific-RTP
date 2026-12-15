@@ -29,6 +29,7 @@ library(showtext)
 
 source("R/plot_functions.R")
 source("R/data.R")
+source("R/guide_functions.R")
 
 options(bslib.bs_version = 5)
 

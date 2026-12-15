@@ -259,6 +259,16 @@ Each component of the program plays a role in rebuilding strength and neuromuscu
 
 General guidelines for adjusting training when the knee shows reactive pain or swelling can be found in [Monitoring the Knee](knee-monitoring.qmd). Progression during this phase will depend on reactive pain, swelling and range of motion, all of which are normal and expected at this stage. In Phase 2, the sessions most likely to need adjusting are Strength and ESD.
 
+### Graft and procedure considerations {#graft-and-procedure-considerations}
+
+The program template assumes a standard ACLR, however the graft type and any additional procedures performed at the time of surgery could significantly alter the programming. These considerations become especially relevant in Phase 2, as loaded knee flexion and weight-bearing strength work increase. The table shown below is adapted from Buckthorpe et al. @buckthorpe2024. The surgeon's specific restrictions (e.g. weight bearing and range of motion limits) always take priority over this guide.
+
+```{r}
+#| results: asis
+#| echo: false
+show_graft_considerations()
+```
+
 ### Individualizing the program
 
 It is unlikely that the athlete's progression will align perfectly with the program, so expect to make changes and be ready to pivot on a daily basis. Prioritize the must-haves of this phase (knee extensor strength in particular) over the nice-to-haves (see [Whole Body Fitness](#whole-body-fitness)). Direct loading of the patellofemoral joint should start low and progress as tolerated. Exercise selection within each component can be adapted to the athlete, the equipment available to them, and their sport. All exercise programming should be done by a CSI Pacific S&C coach or physiotherapist.

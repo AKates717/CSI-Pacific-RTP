@@ -223,7 +223,7 @@ Each component of the program plays an important role in recovering from surgery
 
 ::: ak-table
 | Component | When to Begin | When to Progress |
-|----|----|----|
+|------------------------|------------------------|------------------------|
 | Mobility | Immediately after surgery | Range of motion improves without increasing swelling |
 | Activation | Immediately after surgery | Previous session caused no increase in pain or swelling. OKC leg extensions are added once all Phase 1 criteria are met |
 | Non-ACLR and ESD | Phase 1 criteria are progressing to the satisfaction of the lead practitioner | Must not compromise recovery from surgery |
@@ -243,52 +243,7 @@ The program template assumes a standard ACLR, however the graft type and any add
 ```{r}
 #| results: asis
 #| echo: false
-
-# Graft and procedure considerations for this athlete
-considerations <- get_graft_considerations()
-athlete_keys   <- c(graft_type, additional_procedures)
-athlete_keys   <- athlete_keys[!is.na(athlete_keys) & athlete_keys != ""]
-
-md_table <- function(df) {
-  c("::: ak-table",
-    "",
-    "| Graft or procedure | Programming considerations |",
-    "|--------------------|----------------------------|",
-    paste0("| ", df$label, " | ", df$considerations, " |"),
-    "",
-    ":::")
-}
-
-# Match ignoring capitalisation, in the order entered in the intake form
-mine <- considerations %>%
-  filter(tolower(key) %in% tolower(athlete_keys)) %>%
-  arrange(match(tolower(key), tolower(athlete_keys)))
-
-unknown <- athlete_keys[!tolower(athlete_keys) %in% tolower(considerations$key)]
-
-out <- if (nrow(mine) > 0) {
-  c(paste0("Based on the intake form, the following considerations apply to **",
-           athlete_name, "'s** surgery:"),
-    "",
-    md_table(mine))
-} else {
-  "No graft type or additional procedures have been recorded in the intake form yet."
-}
-
-if (length(unknown) > 0) {
-  out <- c(out, "",
-           paste0("*Not recognised in the intake form: ", paste(unknown, collapse = ", "),
-                  ". Check the spelling against the options in the intake form.*"))
-}
-
-out <- c(out, "",
-         '::: {.callout-note .ak-refs collapse="true" icon="false" title="All graft and procedure considerations"}',
-         "",
-         md_table(considerations),
-         "",
-         ":::")
-
-cat(out, sep = "\n")
+show_graft_considerations()
 ```
 
 ### Individualizing the program
