@@ -266,7 +266,7 @@ The program template assumes a standard ACLR, however the graft type and any add
 ```{r}
 #| results: asis
 #| echo: false
-show_graft_considerations()
+show_graft_considerations(2)
 ```
 
 ### Individualizing the program
