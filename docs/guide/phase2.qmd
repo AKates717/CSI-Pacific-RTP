@@ -203,35 +203,65 @@ cat('</div>\n')  # end flex row
 
 ## The Program
 
-Below you will find links to your training programs.
-
 [Phase 2: Program 1](https://www.teambuildr.com/)
+
+The program in TeamBuildr contains every exercise, set, rep and video. This section explains what each part of the program is for, when it starts or progresses, and what to do when the knee reacts.
 
 @fig-p2-schedule shows an example weekly schedule for this phase of the rehabilitation. The schedule is built around 3x per week targeted strength sessions with 48 hours of recovery between sessions. Non-ACLR workouts on Tuesday and Thursday target strength and neuromuscular control in the rest of the body (e.g. contralateral limb, upper body, core) and are accompanied by targeted BFR work for the affected limb. Twice weekly pool sessions are key at this stage for improving movement patterns in a de-loaded environment. Cardiovascular fitness is trained twice per week, a volume and frequency sufficient to develop and maintain these qualities while prioritizing the primary targets of Phase 2 rehab (e.g. quadriceps strength).
 
 ![Example weekly schedule for Phase 2 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase2_weekly_sched.png){#fig-p2-schedule .lightbox fig-align="left"}
 
-Here are some descriptions of what you can expect throughout these programs
+Each component of the program plays a role in rebuilding strength and neuromuscular control:
 
-- Progression of exercises during this phase will be dependent on reactive pain, swelling, and ROM changes, all of which are normal and expected at this stage. It is unlikely that the athlete's progression will align perfectly with the program; expect to make changes and be ready to pivot on a daily basis
+- **Mobility and Activation**: simple daily exercises, typically done at home, that maintain the range of motion and quadriceps control gained in Phase 1 and help manage pain and swelling. They take little time, need little or no equipment, and the athlete does them on their own.
 
-- Development of muscular strength: Emphasis will progress as follows:
+- **Primer**: structured session performed at the gym, prior to the Strength session. Exercises target specific movement qualities and capacities based on the athlete's functional status. Example exercise categories include dynamic mobility, muscle activation, motor control, balance, and core stability. Both exercise selection and loading are progressed substantially.
 
-  - Non-weight Bearing –\> Weight Bearing
+- **Strength**: the priority of this phase. As the athlete tolerates more exercises, the three sessions become more varied and move toward a typical weekly microcycle, each with its own emphasis. Within the sessions, strength training progressions include:
 
-  - Machine-Based -\> Functional
+  - non-weight-bearing –\> weight-bearing,
+  - machine-based –\> functional exercises
+  - lower intensity (12–20RM) –\> moderate intensity (8–12RM).
 
-  - Lower Intensity (12-20 RM) –\> Moderate Intensity (8-12 RM)
+  Volume first increases to build capacity and reinforce good movement patterns, then decreases as loads increase. Both OKC and CKC exercises are used throughout, with leg extensions following the progression described in [What does the research say?](#sec-p2-research). Higher-intensity strength training may be reached and is likely to improve strength without compromising joint stability @häner2026 .
 
-  - Volume will first increase to increase proximity to maximum intensity at light loads, then decrease as loads begin to increase
+- **Non-ACLR**: strength and neuromuscular control for the rest of the body (contralateral limb, upper body, core).
 
-- Both OKC and CKC exercises will be prescribed throughout this phase
+- **BFR** (optional): low-load BFR training can be recommended after ACLR @häner2026, and is most useful while the knee is not yet ready for heavier loads. See [Blood Flow Restriction](#blood-flow-restriction).
 
-  - Isometric leg extension performed at a fixed angle between 90-60º (5x45s, 1-2x per day)
+- **Pool**: continue recovery of movement patterns in a de-loaded environment. Possibly introduce more dynamic movements like jumping/landing and running drills
 
-  - Restricted ROM (45-90º) loaded leg extensions may begin 4 weeks post ACLR (15-25RM loads)
+- **ESD**: develops and maintains cardiovascular fitness without compromising the primary goals of this phase. See [Whole Body Fitness](#whole-body-fitness).
 
-- Direct loading of the patellofemoral joint will start LOW and progress as tolerated
+### When to start and progress
+
+::: ak-table
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Component               | When to Begin                                               | When to Progress                                                                                                                                    |
++=========================+=============================================================+=====================================================================================================================================================+
+| Mobility and Activation | Continued from Phase 1                                      | Maintain; reduce volume as range of motion and quadriceps control are consistently maintained                                                       |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Primer                  | Phase 1 criteria met; initially may overlap with Activation | Movement quality is maintained at the current load or complexity, and the previous session caused no increase in pain or swelling                   |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Strength                | Phase 1 criteria met                                        | Previous session caused no increase in pain or swelling, and technique is maintained. . Sessions become more varied as more exercises are tolerated |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Non-ACLR                | Continued from Phase 1                                      | As per the athlete's usual training, without compromising recovery of the knee                                                                      |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| BFR                     | Continued from Phase 1 (optional)                           | Gradually replaced by heavier loading as the knee tolerates it                                                                                      |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| Pool                    | Continued from Phase 1                                      | Progress task complexity as movement quality allows                                                                                                 |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+| ESD                     | Continued from Phase 1                                      | Must not cause reactive pain or swelling, or limit strength sessions                                                                                |
++-------------------------+-------------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
+:::
+
+### When the knee reacts
+
+General guidelines for adjusting training when the knee shows reactive pain or swelling can be found in [Monitoring the Knee](knee-monitoring.qmd). Progression during this phase will depend on reactive pain, swelling and range of motion, all of which are normal and expected at this stage. In Phase 2, the sessions most likely to need adjusting are Strength and ESD.
+
+### Individualizing the program
+
+It is unlikely that the athlete's progression will align perfectly with the program, so expect to make changes and be ready to pivot on a daily basis. Prioritize the must-haves of this phase (knee extensor strength in particular) over the nice-to-haves (see [Whole Body Fitness](#whole-body-fitness)). Direct loading of the patellofemoral joint should start low and progress as tolerated. Exercise selection within each component can be adapted to the athlete, the equipment available to them, and their sport. All exercise programming should be done by a CSI Pacific S&C coach or physiotherapist.
 
 ```{=html}
 <div class="break-logo">
@@ -241,13 +271,13 @@ Here are some descriptions of what you can expect throughout these programs
 
 ## Additional Resources
 
-### Whole Body Fitness
+### Whole Body Fitness {#whole-body-fitness}
 
 At the same time that rehab is progressing to include more strength and neuromuscular training for the knee, the rest of the body should also be on track to begin the training needed to restore full-body neuromuscular and physiological function. It is important that an athlete commences later phases of rehabilitation with sufficient physical fitness to allow for intense training needed to return to high level of athletic performance. Evidence suggests that cardiovascular fitness in athletes can remain below pre-injury levels for long periods of time following ACLR @almeida2018. Given the time-frames required to develop these capacities, it is important that they are addressed as early as possible, as opposed to waiting until later stages of the rehab where they may find themselves lacking the fitness required to reach high intensities of training. Upper body strength is also a key component of whole body fitness, and can be trained effectively even when the athlete is still in a non- or low-load-bearing stage (e.g. pull-ups, bench-press, seated shoulder press, seated rows). Lumbo-pelvic-hip (a.k.a. core) strengthening can also continue to progress during this phase, assuming the athlete has met straight-leg-raise quadriceps activation criteria, and given exercises that place little stress on the PFJ.
 
 With all that said, it is important to distinguish between must-haves and nice-to-haves and to prioritize training accordingly. For example, development of cardiovascular fitness is important however in comparison to something like knee extensor strength, it does not prevent the athlete from progressing the complexity and intensity of rehab exercises during this phase @buckthorpe2020. On the contrary, pushing too hard on the stationary bike, for example, may lead to reactive pain,swelling, and fatigue that can delay the attainment of other more pertinent qualities. Therefore, periodization during this phase will prioritize direct rehabilitation of the knee while including thoughtful and reasonable programming to target whole body fitness.
 
-### Blood Flow Restriction
+### Blood Flow Restriction {#blood-flow-restriction}
 
 BFR may continue to be a useful tool for building muscular strength and hypertrophy during the transition from Phase 1 to Phase 2, particularly while the knee is not yet ready for heavier loads. Similar to the research summarized in the [Phase 1 BFR section](phase1.qmd#p1-bfr), studies aligned with the functional and time-based milestones of Phase 2 support the safe implementation of BFR, with mixed findings on effectiveness.
 

@@ -223,7 +223,7 @@ Each component of the program plays an important role in recovering from surgery
 
 ::: ak-table
 | Component | When to Begin | When to Progress |
-|------------------------|------------------------|------------------------|
+|----|----|----|
 | Mobility | Immediately after surgery | Range of motion improves without increasing swelling |
 | Activation | Immediately after surgery | Previous session caused no increase in pain or swelling. OKC leg extensions are added once all Phase 1 criteria are met |
 | Non-ACLR and ESD | Phase 1 criteria are progressing to the satisfaction of the lead practitioner | Must not compromise recovery from surgery |

@@ -235,7 +235,7 @@ Each component of the program plays an important role in preparing the athlete f
 
 - **Mobility** (daily): restores full knee extension first, then flexion. Full extension is the single most important goal before surgery.
 - **Activation** (daily): restores voluntary quadriceps control, working toward a straight leg raise with no extensor lag.
-- **Strength 1 & 2**: rebuilds quadriceps and hamstring strength toward the \> 90% LSI pre-op criteria.
+- **Strength**: rebuilds quadriceps and hamstring strength toward the \> 90% LSI pre-op criteria.
 - **Non-ACLR**: maintains upper body, trunk and uninjured-limb fitness while the knee recovers.
 - **BFR**: adds a strength stimulus at low loads. See [Blood Flow Restriction](#blood-flow-restriction).
 
