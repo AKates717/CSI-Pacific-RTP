@@ -122,21 +122,21 @@ This protocol strives to gather the best available evidence on ACL rehabilitatio
 :::
 
 ::: phase-nav
-[Phase 1: Recovery from surgery](#phase-1-recovery-from-surgery){.phase-nav .btn .phase-1}
+[Phase 1: Recovery from surgery](phase1.qmd){.phase-nav .btn .phase-1}
 :::
 
 ::: phase-nav
-[Phase 2: Strength and neuromuscular control](#phase-2-strength-and-neuromuscular-control){.btn .phase-2}
+[Phase 2: Strength and neuromuscular control](phase2.qmd){.btn .phase-2}
 :::
 
 ::: phase-nav
-[Phase 3: Dynamic Neuromuscular Performance](#phase-3-running-agility-and-landings){.btn .phase-3}
+[Phase 3: Dynamic Neuromuscular Performance](phase3.qmd){.btn .phase-3}
 :::
 
 ::: phase-nav
-[Phase 4: Return to sport](#phase-4-return-to-sport){.btn .phase-4}
+[Phase 4: Return to sport](phase4.qmd){.btn .phase-4}
 :::
 
 ::: phase-nav
-[Phase 5: Return to Performance](#phase-5-prevention-of-re-injury){.btn .phase-5}
+[Phase 5: Return to Performance](phase5.qmd){.btn .phase-5}
 :::

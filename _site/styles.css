@@ -379,6 +379,7 @@ section.level2 > section.level3 > h3 {
   font-family: "Roboto Slab", serif;
   margin-bottom: 1rem;
 }
+/* ----
 section.level2 > section.level3 > h3::after {
   content: "";
   display: block;
@@ -386,6 +387,17 @@ section.level2 > section.level3 > h3::after {
   height: 3px;
   margin-top: 0.4rem;
   background: #D71920;
+}
+---- */
+
+section.level2 > section.level3 > h3 {
+  font-family: "Roboto Slab", serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 1rem;
+  border-left: 3px solid rgba(215, 25, 32, 0.5);
+  padding-left: 0.6rem;
 }
 
 /* ---- References box (collapsed callout at end of chapter) ---- */

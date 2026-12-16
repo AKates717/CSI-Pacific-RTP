@@ -128,13 +128,11 @@ goals_progress_bar(met_n_all, total_n_all)
 
 After achieving sufficient basic neuromuscular function, a period of additional advanced neuromuscular training must begin in order to restore dynamic and explosive neuromuscular performance [@buckthorpe2019a]. This advanced training will involve research-backed progressions of movements that are key during sports such as jumping, hopping, landing, running, agility, and change of direction. These progressions will be guided by criteria targeting **outcomes relying on rapid force development** such as maximal jump height or hop distance, as well as **movement quality** assessed both objectively and subjectively by IST practitioners.
 
-------------------------------------------------------------------------
-
-#### Jumping, Hopping, and Landing
+### Jumping, hopping, and landing
 
 The reintegration of dynamic tasks such as jumping and landing in order to re-develop neuromuscular performance and movement quality, while respecting tissue healing, is an important piece of ACL rehab and is known to positively affect functional outcomes [@buckthorpe2021a]. The Aspetar clinical practice guideline published by Kotsifaki et al. @kotsifaki2023a included evidence from four randomized clinical trials (RCTs) comparing plyometric, agility, and sport-specific exercises to "usual" rehabilitation protocols. Two studies reported significant improvements in knee function at 6 months @risberg2007 and at 1 & 2 years @risberg2009 following ACLR in participants who performed a 6-month neuromuscular exercise program, in comparison to a standard muscle strengthening program. One study demonstrated that an 8-week (4-6 months post-ACLR) functional training program which emphasized plyometrics and agility, in comparison to a control program, led to improved performance on a number of hop/jump tests @souissi2011. Another compared 6-weeks of plyometric, eccentric, and combined training and found that combined training was the most effective for improving functional and psycho-social outcomes @kasmi2021, providing strong evidence for vertical integration @mujika2018 during mid-to-late phase ACL rehabilitation. Overall, the literature supports the inclusion of plyometric training to improve subjective function and functional activities.
 
-When programming and implementing these types of exercises, the practitioner must understand the specific loading demands of the various tasks and the athlete's capacity to tolerate these loading demands. The integration of jumping, hopping and landing into the rehab, aligned with the ACL functional recovery process is guided by the four stage plyometric progression model proposed by Buckthorpe and Della Villa @buckthorpe2021a. This program, outlined in @fig-1 considers the task and it's associated intensity and complexity, the required movement quality and strength to perform the tasks and specific monitoring of responses and criteria.
+When programming and implementing these types of exercises, the practitioner must understand the specific loading demands of the various tasks and the athlete's capacity to tolerate these loading demands. The integration of jumping, hopping and landing into the rehab, aligned with the ACL functional recovery process is guided by the four stage plyometric progression model proposed by Buckthorpe and Della Villa @buckthorpe2021a. This program, outlined in @fig-p3-plyo considers the task and its associated intensity and complexity, the required movement quality and strength to perform the tasks and specific monitoring of responses and criteria.
 
 Progression through the program can be described in terms of:
 
@@ -150,7 +148,7 @@ Progression through the program can be described in terms of:
 
 6.  Compliant surfaces -\> Stiff surfaces
 
-![A plyometric program approach across four stages aligned to the functional recovery framework after ACL reconstruction. Particular training goals, use of plyometrics, progression criteria, training planning considerations, with specific movement exercises and progressions are presented @buckthorpe2021a.](images/Buckthorpe2021a-PlyoProgressionTbl.png){#fig-1 .lightbox}
+![A plyometric program approach across four stages aligned to the functional recovery framework after ACL reconstruction. Particular training goals, use of plyometrics, progression criteria, training planning considerations, with specific movement exercises and progressions are presented @buckthorpe2021a.](images/Buckthorpe2021a-PlyoProgressionTbl.png){#fig-p3-plyo .lightbox}
 
 The entry criteria for stage 1 of this framework would be satisfied if the athlete has met Phase 2 criteria of the CSI Pacific ACL protocol. It is possible that stage 1 jumping/landing progressions could be introduced prior to full completion of Phase 2 criteria (i.e. isometric knee extension LSI \> 70% but \< 75%), and this may be considered by practitioners on a case-by-case basis, with a conservative approach being the default recommendation. These criteria are crucial for determining the introduction of dynamic exercises, as the athlete is likely to exhibit persistent knee extensor weakness which could result in biomechanical compensatory strategies @palmieri-smith2015. At roughly 3 months post surgery, it can be expected that athletes may off-load the knee joint during squatting exercise by over-loading the un-affected side (inter-limb) or using a hip-dominant strategy (intra-limb) @sigward2018. Furthermore these compensation strategies have been demonstrated to persist until 5 months post-ACLR, highlighting the importance of a gradual introduction of more dynamic movements and on thoughtful task selection in order to develop optimal motor patterning @wolpert2011.
 
@@ -166,9 +164,9 @@ The best evidence available to aid in the return-to-run decision comes from a 20
 
 Some studies have suggested that jogging on the treadmill can be commenced once knee extensor LSI reaches \> 70% [@buckthorpe2020; @buckthorpe2020a] while others suggest \> 80% @adams2012. Given the lack of conclusive results at this time, our recommendation is that 70% LSI be the criteria for introducing very low intensity running drills, while 80% LSI is required in order to begin running at a volume and intensity which could achieve cardiovascular adaptation @kotsifaki2023a. This allows for a continuous and careful progression of volume, intensity and complexity of movement.
 
-![An example RTR progression @adams2012.](images/Adams2012-RTR-Progression.png){#fig-2 .lightbox}
+![An example RTR progression @adams2012.](images/Adams2012-RTR-Progression.png){#fig-p3-rtr .lightbox}
 
-@fig-2 shows an example of a RTR progression @adams2012, with options for treadmill or track based progression, which was used to inform the CSI Pacific RTR program. In this framework, progression from one level to the next occurs when the athlete is able to complete the assigned activity with no increase in effusion or pain. Weekly progression is capped at a maximum of 2 levels and at least 48 hours of recovery should be allowed between each running workout.
+@fig-p3-rtr shows an example of a RTR progression @adams2012, with options for treadmill or track based progression, which was used to inform the CSI Pacific RTR program. In this framework, progression from one level to the next occurs when the athlete is able to complete the assigned activity with no increase in effusion or pain. Weekly progression is capped at a maximum of 2 levels and at least 48 hours of recovery should be allowed between each running workout.
 
 Ultimately, in order to RTR, the athlete must satisfy the following criteria:
 
@@ -229,17 +227,15 @@ total_n_all <- nrow(criteria_rtr_abr)
 goals_progress_bar(met_n_all, total_n_all)
 ```
 
-```{=html}
-<div class="break-logo">
-  <img src="images/csi-logo-medal-only.png" alt="">
-</div>
-```
-
-### Agility and Change of Direction
+### Agility and change of direction
 
 Multi-directional dynamic movements that require the ability to accelerate, decelerate and change direction are an important focus of Phase 3 rehab, which must be observed distinctly from simple forward running. COD manoeuvres such as cutting and pivoting are associated with ACL loading and injury risk due to the large multiplanar forces generated at the knee joint during these movements @dossantos2019. Despite this importance, fewer than one in eight studies included in a 2025 scoping review included any formal assessment of COD or agility, with most ACLR protocols continuing to rely almost exclusively on strength and single-leg hop performance @wright2025. Additionally, while direct evidence for specific COD training interventions in ACLR populations remains limited, the framework for progression is supported by biomechanical research in athletic populations @dossantos2019 and expert clinical consensus [@buckthorpe2020a; @taberner2019].
 
 In Phase 3, athletes are introduced to controlled acceleration and deceleration mechanics, lateral movement patterns, and reactive quickness tasks in a predictable, lower-stakes environment. Based on the ten task-based progression provided by Buckthorpe et al @buckthorpe2020a, this controlled introduction of COD work will occur later in Phase 3, once the athlete has demonstrated some proficiency in forward running, unilateral landing/deceleration and unilateral plyometrics. Exercises will begin with simple movements and short angle changes to limit the loading on the knee. COD movements will initially be performed slowly (i.e. with lower approach speeds) thus reducing body momentum and deceleration demand. A scoping review of 22 intervention studies found that balance training and COD technique modification, focusing on reducing lateral trunk lean, narrowing foot plant distance, and increasing knee flexion at ground contact were the most effective gym-based strategies for reducing hazardous knee joint loading during directional changes, producing small-to-moderate effect sizes @dossantos2019. Notably, resistance training alone and generic agility drills performed without coach feedback did not reduce COD-related knee joint loads, underscoring the importance of monitoring and correcting movement quality at this stage. Ultimately, the emphasis on controlled COD with high quality, symmetrical movement will build the neuromuscular foundation for more sport-specific, field-based training in Phases 4 and 5.
+
+### Force plate testing 
+
+being drafted in the force plate workstream
 
 ```{=html}
 <div class="break-logo">
@@ -332,14 +328,14 @@ Below you will find links to your training programs.
 
 [Phase 3: Program 1](https://www.teambuildr.com/)
 
-The example weekly schedule shown in @fig-3 continues to be built around 3x per week targeted strength sessions with 48 hours of recovery between sessions. These workouts now include plyometrics and/or gym-based SAQ and COD work, which is typically programmed to take place after Primer and before Strength. Non-ACLR workouts continue to provide stimulus on days between the main lifts, while prioritizing recovery of the involved limb. ESD workouts will increase in intensity to prepare the athlete for sport-related activities in Phase 4 and 5. These will likely fit well in the same session as non-ACLR lifts but some athletes may respond better to performing ESD sessions as separate workouts throughout the week. Home-based mobility and active recovery continue to be important in the mornings and evenings. Active recovery such as going for short walks or bike rides may be tolerated well at this point.
+The example weekly schedule shown in @fig-p3-schedule continues to be built around 3x per week targeted strength sessions with 48 hours of recovery between sessions. These workouts now include plyometrics and/or gym-based SAQ and COD work, which is typically programmed to take place after Primer and before Strength. Non-ACLR workouts continue to provide stimulus on days between the main lifts, while prioritizing recovery of the involved limb. ESD workouts will increase in intensity to prepare the athlete for sport-related activities in Phase 4 and 5. These will likely fit well in the same session as non-ACLR lifts but some athletes may respond better to performing ESD sessions as separate workouts throughout the week. Home-based mobility and active recovery continue to be important in the mornings and evenings. Active recovery such as going for short walks or bike rides may be tolerated well at this point.
 
-![Example weekly schedule for Phase 1 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase3_weekly_sched.png){#fig-3 .lightbox fig-align="left"}
+![Example weekly schedule for Phase 3 ACL rehabilitation. Times are shown as an example of how each day might be structured.](images/phase3_weekly_sched.png){#fig-p3-schedule .lightbox fig-align="left"}
 
-During phase 3, maximal strength training will remain an important part of the program, and will continue to build in intensity. The introduction of dynamic movements during this phase should roughly follow this task-based progression @buckthorpe2020a seen in @fig-4. The actual time-frame of introduction is only an estimate and is subject to change based on progression through Phase and RTR criteria.
+During phase 3, maximal strength training will remain an important part of the program, and will continue to build in intensity. The introduction of dynamic movements during this phase should roughly follow this task-based progression @buckthorpe2020a seen in @fig-p3-tasks. The actual time-frame of introduction is only an estimate and is subject to change based on progression through Phase and RTR criteria.
 
 ```{r}
-#| label: fig-4
+#| label: fig-p3-tasks
 #| fig-cap: "Example schedule for the introduction of dynamic tasks in Phase 3 ACL rehabilitation.  Week numbers are for display purposes only and will vary for each unique individual.  Plyo = Plyometrics; COD = Change of direction"
 
 
@@ -446,3 +442,8 @@ ggplot(tasks) +
   <img src="images/csi-logo-medal-only.png" alt="">
 </div>
 ```
+
+:::: {.callout-note .ak-refs collapse="true" title="References" icon="false"}
+::: {#refs}
+:::
+::::

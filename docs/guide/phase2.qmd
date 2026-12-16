@@ -294,6 +294,15 @@ BFR may continue to be a useful tool for building muscular strength and hypertro
 
 In a recent randomized controlled trial, patients with a hamstring graft began BFR training four weeks post-ACLR, once they could stand on one leg unsupported for \> 5 s, had knee ROM between 0–90º, and could perform a straight leg raise with sufficient quadriceps activation @barzyk2026. Alongside standard rehabilitation, patients performed bilateral leg press (30-15-15-15 repetitions) at 20–30% of estimated 1RM, twice per week for four weeks. Both the BFR and non-BFR groups improved in pain, strength, range of motion and knee function, but there were no differences between groups. The authors suggest the low loads and bilateral exercise may have provided an insufficient training stimulus. In contrast, when BFR training at 30% 1RM was compared with heavier training (70% 1RM) without BFR, patients with a hamstring graft who trained with BFR showed greater gains in quadriceps and hamstring strength and knee function over 12 weeks @demelo2022. Together, these findings suggest BFR may be most valuable when the knee is not yet ready to tolerate heavier loads. When BFR is used in Phase 2, it should complement, not replace, progressive strength training, and unilateral exercise selection should be considered.
 
+## Notes and Considerations for Reviewers
+
+All feedback is welcome, however here are some considerations that should help inform the development of this chapter.
+
+- The program now separates daily **Activation** (simple, home-based, self-led) from the **Primer** (coached, equipment-based, progressively loaded, performed before Strength). Does this distinction match how you would run these sessions, and are the labels clear to both practitioners and athletes?
+- Strength begins as one session repeated three times per week and becomes more varied from about week 8. Do the timings in [When to start and progress](#when-to-start-and-progress) reflect your experience?
+- The Phase 2 graft and procedure considerations are drafts based on common clinical practice. Please review them, and suggest peer-reviewed sources or surgeon-specific guidelines where possible.
+- NMES is not included in Phase 2 of this draft. If you feel it should be (e.g. for athletes with persistent quadriceps activation deficits), please say so, ideally with supporting research.
+
 ```{=html}
 <div class="break-logo">
   <img src="images/csi-logo-medal-only.png" alt="">
