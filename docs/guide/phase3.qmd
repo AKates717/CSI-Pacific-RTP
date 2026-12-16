@@ -15,8 +15,10 @@ Upon completing phase 2 the athlete has developed adequate strength and neuromus
 
 ::: {.callout-important title="Most Important Goals — Phase 3"}
 - Muscular Strength Returns towards pre-injury values
-- Develop quality jumping/hopping/landing performance while progressing intensity and capacity
-- Demonstrate movement competence and confidence in agility and change of direction exercises
+- Restore dynamic postural stability on the involved limb
+- Develop quality jumping, hopping and landing while progressing intensity and capacity
+- Meet return-to-run criteria and complete a progressive return to running
+- Demonstrate movement competence and confidence in agility and change of direction tasks
 :::
 
 **`r athlete_name`'s** progress towards these goals will be assessed via the criteria seen below. Detailed description of each criteria and the associated testing methodology can be found in the [Testing](#sec-p3-testing) section.
@@ -124,13 +126,31 @@ goals_progress_bar(met_n_all, total_n_all)
 </div>
 ```
 
-## What does the research say? {#preop-outcomes}
+## What does the research say? {#sec-p3-research}
 
 After achieving sufficient basic neuromuscular function, a period of additional advanced neuromuscular training must begin in order to restore dynamic and explosive neuromuscular performance [@buckthorpe2019a]. This advanced training will involve research-backed progressions of movements that are key during sports such as jumping, hopping, landing, running, agility, and change of direction. These progressions will be guided by criteria targeting **outcomes relying on rapid force development** such as maximal jump height or hop distance, as well as **movement quality** assessed both objectively and subjectively by IST practitioners.
 
+### Muscular strength
+
+Quadriceps strength deficits are among the most persistent impairments after ACLR. More symmetrical quadriceps strength before return to sport reduces the knee re-injury rate @grindem2016, and a lower hamstring-to-quadriceps ratio of the involved leg is associated with greater risk of graft rupture @kyritsis2016. After clearing Phase 2 criteria, the athlete has begun to address these deficits, but continued progressive strength training remains necessary. The literature provides some proven examples of how strength training can evolve in this phase, and the strength objectives that can be achieved. For example, in amateur male soccer players following a criteria-based, progressive strength program, peak quadriceps and hamstring strength of the involved leg was no different from healthy controls by 7 months, although only two thirds reached a quadriceps LSI \> 90% by 10 months @welling2019.
+
+In Phase 3 the emphasis shifts from hypertrophy and strength-endurance towards maximal strength and the ability to produce force quickly. In the Welling program this meant progressing to heavy loads (\> 80% 1RM, e.g. 5 × 3), performing the concentric phase with the intention to move fast, and controlling time under tension with slow eccentric tempos (5–6 s) @welling2019. High-intensity strength training is likely to improve strength measures without compromising joint stability @häner2026. Velocity-based training offers a practical way to prescribe these heavier, faster loads. Velocity targets set the load each day, and velocity-loss limits stop sets before failure, managing fatigue and protecting the rate of force development [@forelli2025a]. The use of VBT can be expected in late Phase 3 programs and in Phase 4.
+
+Adequate strength is also a pre-requisite for initiating dynamic tasks in this phase. In 413 patients with a hamstring graft, a quadriceps LSI of 65% at 4 months was the best single isokinetic predictor of returning to running @grondin2022, although CSI Pacific thresholds are based on isometric assessment for practical reasons (see [Running](#running)). Once jumping, landing and running are introduced into the program, Strength sessions are planned alongside these components, rather than competing with them. Jumping and landing exercises fit naturally with Strength sessions and are typically integrated in Phase 3 training plans.
+
+The Phase 3 strength criteria combine isolated quadriceps and hamstring strength (\> 90%) [@cooper2018] with functional measures of strength such as the single leg rise and a trap bar squat. The trap bar squat threshold is a CSI Pacific rule rather than one taken from the literature. This squat variation was chosen because it is safe for most individuals, provides the opportunity to standardize squat depth, and a trap bar can be reliably found in most high performance gyms. The same threshold can be applied to the leg press, which practitioners may wish to include as part of the criteria if they have access to a high-quality leg press machine.
+
+### Dynamic postural stability
+
+Dynamic postural stability is the ability to maintain balance during the transition from a dynamic to a stable state @goldie1989. In sport, it could also be used to describe the ability to stay balanced while moving, and to regain balance quickly after a disturbance such as a landing. A deficit in single-leg postural stability of the involved limb was one of the factors that predicted a second ACL injury after return to sport @paterno2010. Phase 3 assesses it in three ways:
+
+- **Y-Balance** (≥ 95%): reaching with the free leg in three directions while balancing on the test leg. Anterior reach is also linked to knee extensor strength. In hamstring-graft patients, an anterior reach below 90% of the other side at 3 months was associated with a knee extension strength LSI still below 90% at 6 months @kawasaki.
+- **Vestibular balance** (horizontal and vertical, ≥ 15 s): single-leg balance tests adopted from the Melbourne ACL guide @cooper2018 which assess the athlete's ability to maintain postural stability while the visual and vestibular systems are challenged by moving the head in different directions.
+- **Time to stabilization (TTS)**: how quickly the athlete becomes still after landing. Female collegiate athletes with ACLR took longer to stabilize after a single-leg jump landing than matched healthy athletes, even after returning to play @webster2010. Evidence for the bilateral drop-and-stick used here is limited, so its thresholds are CSI Pacific rules (see [Force plate testing](#force-plate-testing)) which help guide decisions on progression to more demanding landing/deceleration tasks.
+
 ### Jumping, hopping, and landing
 
-The reintegration of dynamic tasks such as jumping and landing in order to re-develop neuromuscular performance and movement quality, while respecting tissue healing, is an important piece of ACL rehab and is known to positively affect functional outcomes [@buckthorpe2021a]. The Aspetar clinical practice guideline published by Kotsifaki et al. @kotsifaki2023a included evidence from four randomized clinical trials (RCTs) comparing plyometric, agility, and sport-specific exercises to "usual" rehabilitation protocols. Two studies reported significant improvements in knee function at 6 months @risberg2007 and at 1 & 2 years @risberg2009 following ACLR in participants who performed a 6-month neuromuscular exercise program, in comparison to a standard muscle strengthening program. One study demonstrated that an 8-week (4-6 months post-ACLR) functional training program which emphasized plyometrics and agility, in comparison to a control program, led to improved performance on a number of hop/jump tests @souissi2011. Another compared 6-weeks of plyometric, eccentric, and combined training and found that combined training was the most effective for improving functional and psycho-social outcomes @kasmi2021, providing strong evidence for vertical integration @mujika2018 during mid-to-late phase ACL rehabilitation. Overall, the literature supports the inclusion of plyometric training to improve subjective function and functional activities.
+The reintegration of dynamic tasks such as jumping and landing in order to re-develop neuromuscular performance and movement quality, while respecting tissue healing, is an important piece of ACL rehab and is known to positively affect functional outcomes [@buckthorpe2021a]. The Aspetar clinical practice guideline published by Kotsifaki et al. @kotsifaki2023a included evidence from four randomized clinical trials (RCTs) comparing plyometric, agility, and sport-specific exercises to "usual" rehabilitation protocols. Two studies reported significant improvements in knee function at 6 months @risberg2007 and at 1 & 2 years @risberg2009 following ACLR in participants who performed a 6-month neuromuscular exercise program, in comparison to a standard muscle strengthening program. One study demonstrated that an 8-week (4-6 months post-ACLR) functional training program which emphasized plyometrics and agility, in comparison to a control program, led to improved performance on a number of hop/jump tests @souissi2011. Another compared 6-weeks of plyometric, eccentric, and combined training and found that combined training was the most effective for improving functional and psycho-social outcomes @kasmi2021, supporting vertical integration @mujika2018 during mid-to-late phase ACL rehabilitation. Overall, the literature supports the inclusion of plyometric training to improve subjective function and functional activities.
 
 When programming and implementing these types of exercises, the practitioner must understand the specific loading demands of the various tasks and the athlete's capacity to tolerate these loading demands. The integration of jumping, hopping and landing into the rehab, aligned with the ACL functional recovery process is guided by the four stage plyometric progression model proposed by Buckthorpe and Della Villa @buckthorpe2021a. This program, outlined in @fig-p3-plyo considers the task and its associated intensity and complexity, the required movement quality and strength to perform the tasks and specific monitoring of responses and criteria.
 
@@ -154,7 +174,7 @@ The entry criteria for stage 1 of this framework would be satisfied if the athle
 
 Stage 2 and 3 plyometric progressions fit well within Phase 3 of the current protocol, as we seek to develop bilateral power, unilateral eccentric control, and neuromuscular function during more dynamic tasks. Stage 4 of the plyometric progressions will be discussed in more depth in the Phase 4: RTS chapter of this protocol
 
-### Running
+### Running {#running}
 
 At this stage of the rehab, it is likely that the athlete will meet criteria to begin a progressive return to running (RTR). This is a key element in the RTS/RTP journey @ardern2016 and an important aspect of the transition from impairment-focused tasks of early-phase rehab to the dynamic, functional tasks of late-phase rehab @rambaud2018. The RTR decision is an important one, since a pre-mature introduction of running can increase the risk of re-injury @kyritsis2016, while delayed progress may hinder motivation and psychological readiness to RTS @ardern2013.
 
@@ -233,7 +253,7 @@ Multi-directional dynamic movements that require the ability to accelerate, dece
 
 In Phase 3, athletes are introduced to controlled acceleration and deceleration mechanics, lateral movement patterns, and reactive quickness tasks in a predictable, lower-stakes environment. Based on the ten task-based progression provided by Buckthorpe et al @buckthorpe2020a, this controlled introduction of COD work will occur later in Phase 3, once the athlete has demonstrated some proficiency in forward running, unilateral landing/deceleration and unilateral plyometrics. Exercises will begin with simple movements and short angle changes to limit the loading on the knee. COD movements will initially be performed slowly (i.e. with lower approach speeds) thus reducing body momentum and deceleration demand. A scoping review of 22 intervention studies found that balance training and COD technique modification, focusing on reducing lateral trunk lean, narrowing foot plant distance, and increasing knee flexion at ground contact were the most effective gym-based strategies for reducing hazardous knee joint loading during directional changes, producing small-to-moderate effect sizes @dossantos2019. Notably, resistance training alone and generic agility drills performed without coach feedback did not reduce COD-related knee joint loads, underscoring the importance of monitoring and correcting movement quality at this stage. Ultimately, the emphasis on controlled COD with high quality, symmetrical movement will build the neuromuscular foundation for more sport-specific, field-based training in Phases 4 and 5.
 
-### Force plate testing 
+### Force plate testing {#force-plate-testing}
 
 being drafted in the force plate workstream
 
