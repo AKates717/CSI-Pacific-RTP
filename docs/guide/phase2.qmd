@@ -229,7 +229,7 @@ Each component of the program plays a role in rebuilding strength and neuromuscu
 
 - **BFR** (optional): low-load BFR training can be recommended after ACLR @häner2026, and is most useful while the knee is not yet ready for heavier loads. See [Blood Flow Restriction](#blood-flow-restriction).
 
-- **Pool**: continue recovery of movement patterns in a de-loaded environment. Possibly introduce more dynamic movements like jumping/landing and running drills
+- **Pool**: continue recovery of movement patterns in a de-loaded environment, progressing from deep to shallower water. Possibly introduce dynamic movements like jumping/landing and running drills. See [Aquatic Therapy](phase1.qmd#aquatic-therapy).
 
 - **ESD**: develops and maintains cardiovascular fitness without compromising the primary goals of this phase. See [Whole Body Fitness](#whole-body-fitness).
 
@@ -279,13 +279,14 @@ It is unlikely that the athlete's progression will align perfectly with the prog
 </div>
 ```
 
-## Additional Resources
+## Additional Resources {#sec-p2-add-resources}
 
 ### Whole Body Fitness {#whole-body-fitness}
 
-At the same time that rehab is progressing to include more strength and neuromuscular training for the knee, the rest of the body should also be on track to begin the training needed to restore full-body neuromuscular and physiological function. It is important that an athlete commences later phases of rehabilitation with sufficient physical fitness to allow for intense training needed to return to high level of athletic performance. Evidence suggests that cardiovascular fitness in athletes can remain below pre-injury levels for long periods of time following ACLR @almeida2018. Given the time-frames required to develop these capacities, it is important that they are addressed as early as possible, as opposed to waiting until later stages of the rehab where they may find themselves lacking the fitness required to reach high intensities of training. Upper body strength is also a key component of whole body fitness, and can be trained effectively even when the athlete is still in a non- or low-load-bearing stage (e.g. pull-ups, bench-press, seated shoulder press, seated rows). Lumbo-pelvic-hip (a.k.a. core) strengthening can also continue to progress during this phase, assuming the athlete has met straight-leg-raise quadriceps activation criteria, and given exercises that place little stress on the PFJ.
+At the same time that rehab is progressing to include more strength and neuromuscular training for the knee, the rest of the body should also be on track to begin the training needed to restore full-body neuromuscular and physiological function. It is important that an athlete commences later phases of rehabilitation with sufficient physical fitness to allow for intense training needed to return to high level of athletic performance. Evidence suggests that cardiovascular fitness in athletes can remain below pre-injury levels for long periods of time following ACLR @almeida2018. 
+Given the time-frames required to develop these capacities, it is important that they are addressed as early as possible, as opposed to waiting until later stages of the rehab, when a lack of fitness may limit the intensity of training the athlete can reach. Upper body strength is also a key component of whole body fitness, and can be trained effectively while lower-limb loading is still limited (e.g. pull-ups, bench-press, seated shoulder press, seated rows). Lumbo-pelvic-hip (a.k.a. core) strengthening can also continue to progress during this phase, using exercises that place little stress on the PFJ
 
-With all that said, it is important to distinguish between must-haves and nice-to-haves and to prioritize training accordingly. For example, development of cardiovascular fitness is important however in comparison to something like knee extensor strength, it does not prevent the athlete from progressing the complexity and intensity of rehab exercises during this phase @buckthorpe2020. On the contrary, pushing too hard on the stationary bike, for example, may lead to reactive pain,swelling, and fatigue that can delay the attainment of other more pertinent qualities. Therefore, periodization during this phase will prioritize direct rehabilitation of the knee while including thoughtful and reasonable programming to target whole body fitness.
+With all that said, it is important to distinguish between must-haves and nice-to-haves and to prioritize training accordingly. For example, development of cardiovascular fitness is important however in comparison to something like knee extensor strength, it does not prevent the athlete from progressing the complexity and intensity of rehab exercises during this phase @buckthorpe2020. On the contrary, pushing too hard on the stationary bike, for example, may lead to reactive pain, swelling, and fatigue that can delay the attainment of other more pertinent qualities. Therefore, periodization during this phase will prioritize direct rehabilitation of the knee while including thoughtful and reasonable programming to target whole body fitness.
 
 ### Blood Flow Restriction {#blood-flow-restriction}
 
