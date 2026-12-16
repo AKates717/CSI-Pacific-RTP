@@ -261,7 +261,7 @@ General guidelines for adjusting training when the knee shows reactive pain or s
 
 ### Graft and procedure considerations {#graft-and-procedure-considerations}
 
-The program template assumes a standard ACLR, however the graft type and any additional procedures performed at the time of surgery could significantly alter the programming. These considerations become especially relevant in Phase 2, as loaded knee flexion and weight-bearing strength work increase. The table shown below is adapted from Buckthorpe et al. @buckthorpe2024. The surgeon's specific restrictions (e.g. weight bearing and range of motion limits) always take priority over this guide.
+The program template assumes a standard ACLR, however the graft type and any additional procedures performed at the time of surgery could significantly alter the programming. These considerations become especially relevant in Phase 2, as loaded knee flexion and weight-bearing strength work increase. These are general programming considerations; the surgeon's specific restrictions (e.g. weight bearing and range of motion limits) always take priority over this guide.
 
 ```{r}
 #| results: asis
